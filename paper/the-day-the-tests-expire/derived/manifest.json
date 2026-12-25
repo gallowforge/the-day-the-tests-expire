@@ -1,0 +1,21 @@
+{
+ "inputs": {
+  "analysis.py": "cf88cd4ab0f2b4fdbc30be9ab0ab425e3c17a6a2053ac292ce4cbda62d48ebca",
+  "data/audit.json": "2d49c17ecae772ede4bb31be485aea7e5b374410e9fc5b8d923818ec6d7c3082",
+  "data/certs-corrected.csv": "191251139df6fd51e81697c1f568dd618ef625cf02e6d7faa304593f34b1d040",
+  "data/certs.csv": "95afd9fc0bfed0b33e1b2ff5dead17d5b5aa37634a384d03dfb3a88f4fee0e4c",
+  "data/forecast.json": "1b1f0afaa4a09966d39f6652539efb44d7bdff579d1dde1b04814e0c608b71b3",
+  "data/frame.json": "46c8abae028891e46773b30c524c8dd9c5db1134790f73e03a9a619d7904cfea",
+  "data/judge.py": "1c111ad8e3729c404110005d00b01440063aa7222b0e1c3814640d2f8fe2bdd5",
+  "data/measure.py": "895d4a234cbd360c1ce4fd72818ef1dd11a7f9d7ceec44530bc6fb0ea877edbe",
+  "data/projects.csv": "373cb885aabe3a40943a7612375efb635af9f200b43ab33a3ee297bee23e2457",
+  "data/reader-check.json": "267a4bad4ba5adf8353fb86aec025906eea215022f36c17a671090644e373a0d",
+  "data/recount.json": "a905751781bf869ea10fdeb1a23fa2d790b4a9d9d0fc0f583e4eaf5199f4ad38"
+ },
+ "outputs": {
+  "derived/choices.json": "8bc8c40ec3493aa2a8da140c85ebe2ef88a28f00cef33378427011bf12fe6cf8",
+  "derived/judged.json": "2cfa92868c3628005dd95e37c9d8099c16a3e4029ce293891ddf6e77de741f8b",
+  "derived/lastday.json": "ab248b34f683d46d556dec2111725dd66b15503c833f7e20fe191d1a6a9e88b5",
+  "derived/results.json": "a4b9a7959b20ef4be70f33c482d001760ef58c393d809f320eba7beeacd3a692"
+ }
+}

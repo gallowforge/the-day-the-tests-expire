@@ -1,0 +1,11 @@
+# made by the commands of the README
+/work/
+/for-the-projects/
+/paper/*/data/
+/out/
+__pycache__/
+*.pyc
+paper-kit/.venv/
+paper-kit/.tools/
+paper-kit/.work/
+paper-kit/out/

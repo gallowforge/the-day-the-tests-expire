@@ -1,0 +1,697 @@
+{
+ "values": {
+  "after.of.replaced": {
+   "v": 0.9326923077,
+   "dp": 0,
+   "unit": "pct",
+   "says": "of those replaced, replaced only after",
+   "lo": 0.8775510204,
+   "hi": 0.9791666667,
+   "k": 97,
+   "n": 104
+  },
+  "again": {
+   "v": 26,
+   "dp": 0,
+   "unit": "",
+   "says": "projects late at two last days or more, of those late at one",
+   "k": 26,
+   "n": 64
+  },
+  "alive": {
+   "v": 236,
+   "dp": 0,
+   "unit": "",
+   "says": "deadlines in projects with other commits in the year before",
+   "k": 236,
+   "n": 257
+  },
+  "alive.still": {
+   "v": 0.436440678,
+   "dp": 0,
+   "unit": "pct",
+   "says": "still there, projects with other commits in the year before",
+   "lo": 0.3571428571,
+   "hi": 0.5223214286,
+   "k": 103,
+   "n": 236
+  },
+  "anybefore": {
+   "v": 0.04280155642,
+   "dp": 0,
+   "unit": "pct",
+   "says": "gone before the last day, by any way",
+   "lo": 0.0192926045,
+   "hi": 0.07239819005,
+   "k": 11,
+   "n": 257
+  },
+  "anylater": {
+   "v": 0.1828793774,
+   "dp": 0,
+   "unit": "pct",
+   "says": "gone later, by any way",
+   "lo": 0.1291512915,
+   "hi": 0.2406639004,
+   "k": 47,
+   "n": 257
+  },
+  "anymonth": {
+   "v": 0.2918287938,
+   "dp": 0,
+   "unit": "pct",
+   "says": "gone in the 30 days after, by any way",
+   "lo": 0.2149837134,
+   "hi": 0.3706563707,
+   "k": 75,
+   "n": 257
+  },
+  "audit.deadlines": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "random repositories without a file today: deadlines"
+  },
+  "audit.drawn": {
+   "v": 200,
+   "dp": 0,
+   "unit": "",
+   "says": "random repositories without a file today: drawn"
+  },
+  "audit.late": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "random repositories without a file today: late"
+  },
+  "audit.read": {
+   "v": 200,
+   "dp": 0,
+   "unit": "",
+   "says": "random repositories without a file today: read"
+  },
+  "audit.with_past": {
+   "v": 1,
+   "dp": 0,
+   "unit": "",
+   "says": "random repositories without a file today: with_past"
+  },
+  "audit.without": {
+   "v": 3642,
+   "dp": 0,
+   "unit": "",
+   "says": "random repositories without a file today: without"
+  },
+  "before": {
+   "v": 0.02723735409,
+   "dp": 0,
+   "unit": "pct",
+   "says": "replaced in the 90 days before the last day",
+   "lo": 0.008097165992,
+   "hi": 0.05185185185,
+   "k": 7,
+   "n": 257
+  },
+  "bought": {
+   "v": 9.992381645,
+   "dp": 1,
+   "unit": "",
+   "says": "years until the last day of the new certificate, middle case, first 30 days after",
+   "n": 68
+  },
+  "bought.short": {
+   "v": 0.2352941176,
+   "dp": 0,
+   "unit": "pct",
+   "says": "new certificates with under two years",
+   "k": 16,
+   "n": 68
+  },
+  "came": {
+   "v": 20,
+   "dp": 0,
+   "unit": "",
+   "says": "last days whose certificates came less than 90 days before"
+  },
+  "certs": {
+   "v": 3616,
+   "dp": 0,
+   "unit": "",
+   "says": "certificates counted"
+  },
+  "certs.all": {
+   "v": 12654,
+   "dp": 0,
+   "unit": "",
+   "says": "certificates in all files, by project"
+  },
+  "certs.projects": {
+   "v": 250,
+   "dp": 0,
+   "unit": "",
+   "says": "projects with a counted certificate"
+  },
+  "coming": {
+   "v": 51,
+   "dp": 0,
+   "unit": "",
+   "says": "deadlines in 2027 and 2028"
+  },
+  "coming.certs": {
+   "v": 105,
+   "dp": 0,
+   "unit": "",
+   "says": "certificates behind them"
+  },
+  "coming.projects": {
+   "v": 38,
+   "dp": 0,
+   "unit": "",
+   "says": "projects with one"
+  },
+  "copied": {
+   "v": 17,
+   "dp": 0,
+   "unit": "",
+   "says": "cases that lie in a folder named by a library and its version; all are of one project and still there"
+  },
+  "day": {
+   "v": 0.3382352941,
+   "dp": 0,
+   "unit": "pct",
+   "says": "of the replacements in the first 30 days, those in the first 24 hours",
+   "lo": 0.2222222222,
+   "hi": 0.4534883721,
+   "k": 23,
+   "n": 68
+  },
+  "drawn": {
+   "v": 358,
+   "dp": 0,
+   "unit": "",
+   "says": "last days drawn in the first figure"
+  },
+  "drawn.projects": {
+   "v": 119,
+   "dp": 0,
+   "unit": "",
+   "says": "their projects"
+  },
+  "early": {
+   "v": 101,
+   "dp": 0,
+   "unit": "",
+   "says": "last days that had no certificate left 90 days before, of all that passed",
+   "k": 101,
+   "n": 378
+  },
+  "early.year": {
+   "v": 72,
+   "dp": 0,
+   "unit": "",
+   "says": "of these, gone more than a year before",
+   "k": 72,
+   "n": 101
+  },
+  "fails.after": {
+   "v": 0.1029411765,
+   "dp": 0,
+   "unit": "pct",
+   "says": "commits that say expir and name a failure, first 30 days after",
+   "lo": 0.04,
+   "hi": 0.1756756757,
+   "k": 7,
+   "n": 68
+  },
+  "false.moved": {
+   "v": 0.385806815,
+   "dp": 1,
+   "unit": "",
+   "says": "the jump at a false date: moved",
+   "lo": -0.7998413538,
+   "hi": 1.699480683,
+   "n": 270
+  },
+  "false.pretended": {
+   "v": 1.490157075,
+   "dp": 1,
+   "unit": "",
+   "says": "the jump at a false date: pretended",
+   "lo": -0.6051544294,
+   "hi": 4.321981424,
+   "n": 499
+  },
+  "fc.before": {
+   "v": 4,
+   "dp": 0,
+   "unit": "",
+   "says": "forecast: before",
+   "lo": 0,
+   "hi": 16
+  },
+  "fc.before.factor": {
+   "v": 2.0,
+   "dp": 1,
+   "unit": "",
+   "says": "factor of the widening"
+  },
+  "fc.before.in": {
+   "v": 9,
+   "dp": 0,
+   "unit": "",
+   "says": "past windows inside the plain 95% interval",
+   "k": 9,
+   "n": 11
+  },
+  "fc.copied": {
+   "v": 3,
+   "dp": 0,
+   "unit": "",
+   "says": "coming last days that lie in the copied release"
+  },
+  "fc.known": {
+   "v": 314,
+   "dp": 0,
+   "unit": "",
+   "says": "past deadlines that feed the forecast"
+  },
+  "fc.late": {
+   "v": 17,
+   "dp": 0,
+   "unit": "",
+   "says": "forecast: late",
+   "lo": 9,
+   "hi": 26
+  },
+  "fc.late.factor": {
+   "v": 1.0,
+   "dp": 1,
+   "unit": "",
+   "says": "factor of the widening"
+  },
+  "fc.late.in": {
+   "v": 11,
+   "dp": 0,
+   "unit": "",
+   "says": "past windows inside the plain 95% interval",
+   "k": 11,
+   "n": 11
+  },
+  "fc.still": {
+   "v": 30,
+   "dp": 0,
+   "unit": "",
+   "says": "forecast: still",
+   "lo": 20,
+   "hi": 38
+  },
+  "fc.still.factor": {
+   "v": 1.0,
+   "dp": 1,
+   "unit": "",
+   "says": "factor of the widening"
+  },
+  "fc.still.in": {
+   "v": 11,
+   "dp": 0,
+   "unit": "",
+   "says": "past windows inside the plain 95% interval",
+   "k": 11,
+   "n": 11
+  },
+  "frame": {
+   "v": 4000,
+   "dp": 0,
+   "unit": "",
+   "says": "repositories in the frame"
+  },
+  "frame.unread": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "repositories whose file list could not be read"
+  },
+  "holding": {
+   "v": 327,
+   "dp": 0,
+   "unit": "",
+   "says": "projects with a certificate file under a test path today"
+  },
+  "jump.diff": {
+   "v": 24.89717838,
+   "dp": 0,
+   "unit": "",
+   "says": "more replacements per 100 open deadlines in the 30 days after than in the 30 before",
+   "lo": 17.73734177,
+   "hi": 32.61294638,
+   "n": 257
+  },
+  "jump.ratio": {
+   "v": 10.06968641,
+   "dp": 1,
+   "unit": "",
+   "says": "times as many",
+   "lo": 5.37329932,
+   "hi": 33.0019305,
+   "n": 257
+  },
+  "later": {
+   "v": 0.1128404669,
+   "dp": 0,
+   "unit": "pct",
+   "says": "replaced later",
+   "lo": 0.068,
+   "hi": 0.1647509579,
+   "k": 29,
+   "n": 257
+  },
+  "left.bundle": {
+   "v": 0.9708737864,
+   "dp": 0,
+   "unit": "",
+   "says": "the step in cases that were left out: bundle",
+   "lo": 0.0,
+   "hi": 6.0,
+   "n": 107
+  },
+  "left.path": {
+   "v": 3.434343434,
+   "dp": 0,
+   "unit": "",
+   "says": "the step in cases that were left out: path",
+   "lo": 0.5730292117,
+   "hi": 7.535005207,
+   "n": 369
+  },
+  "loo.diff": {
+   "v": 24.89717838,
+   "dp": 0,
+   "unit": "",
+   "says": "the same with one project left out, smallest and largest",
+   "lo": 23.65743637,
+   "hi": 26.75314667
+  },
+  "loo.ratio": {
+   "v": 10.06968641,
+   "dp": 1,
+   "unit": "",
+   "says": "the same with one project left out, smallest and largest",
+   "lo": 9.482880756,
+   "hi": 13.78285714
+  },
+  "month": {
+   "v": 0.2645914397,
+   "dp": 0,
+   "unit": "pct",
+   "says": "replaced in the 30 days after",
+   "lo": 0.1949685535,
+   "hi": 0.3374485597,
+   "k": 68,
+   "n": 257
+  },
+  "month.median": {
+   "v": 1.726898148,
+   "dp": 1,
+   "unit": "",
+   "says": "days from the last moment to the replacement, middle case of the first 30 days"
+  },
+  "most": {
+   "v": 17,
+   "dp": 0,
+   "unit": "",
+   "says": "deadlines of the project with the most"
+  },
+  "n": {
+   "v": 257,
+   "dp": 0,
+   "unit": "",
+   "says": "deadlines in the main group"
+  },
+  "n.certs": {
+   "v": 863,
+   "dp": 0,
+   "unit": "",
+   "says": "certificates in the main group"
+  },
+  "n.projects": {
+   "v": 108,
+   "dp": 0,
+   "unit": "",
+   "says": "projects in the main group"
+  },
+  "old.after": {
+   "v": 0.2642276423,
+   "dp": 0,
+   "unit": "pct",
+   "says": "replaced in the 30 days after, by the faulty rule",
+   "k": 65,
+   "n": 246
+  },
+  "old.before": {
+   "v": 0.02352941176,
+   "dp": 0,
+   "unit": "pct",
+   "says": "replaced in the 30 days before, by the faulty rule",
+   "k": 6,
+   "n": 255
+  },
+  "old.diff": {
+   "v": 24.06982305,
+   "dp": 0,
+   "unit": "",
+   "says": "the step by the faulty rule",
+   "lo": 16.83151564,
+   "hi": 31.76666667,
+   "n": 257
+  },
+  "other.lowest": {
+   "v": 15.17241379,
+   "dp": 0,
+   "unit": "",
+   "says": "lowest interval end of the jump under every other way to count"
+  },
+  "other.n": {
+   "v": 14,
+   "dp": 0,
+   "unit": "",
+   "says": "other ways to count"
+  },
+  "out": {
+   "v": 0.1128404669,
+   "dp": 0,
+   "unit": "pct",
+   "says": "taken out or swapped, not replaced by a later one",
+   "lo": 0.07094594595,
+   "hi": 0.1612903226,
+   "k": 29,
+   "n": 257
+  },
+  "out.bundle": {
+   "v": 854,
+   "dp": 0,
+   "unit": "",
+   "says": "in a file with more than ten certificates"
+  },
+  "out.copy": {
+   "v": 260,
+   "dp": 0,
+   "unit": "",
+   "says": "a copy; an earlier project has it"
+  },
+  "out.dead": {
+   "v": 190,
+   "dp": 0,
+   "unit": "",
+   "says": "had run out before it came in"
+  },
+  "out.path": {
+   "v": 6442,
+   "dp": 0,
+   "unit": "",
+   "says": "not under a test path"
+  },
+  "out.pilot": {
+   "v": 813,
+   "dp": 0,
+   "unit": "",
+   "says": "also in a project of the trial"
+  },
+  "out.public": {
+   "v": 189,
+   "dp": 0,
+   "unit": "",
+   "says": "issued by a public authority"
+  },
+  "out.short": {
+   "v": 110,
+   "dp": 0,
+   "unit": "",
+   "says": "less than 30 days left when it came in"
+  },
+  "out.vendor": {
+   "v": 180,
+   "dp": 0,
+   "unit": "",
+   "says": "in a folder of somebody else's code"
+  },
+  "own.diff": {
+   "v": 26.75314667,
+   "dp": 0,
+   "unit": "",
+   "says": "the step without the copied release",
+   "lo": 19.78319783,
+   "hi": 33.94079556,
+   "n": 240
+  },
+  "own.still": {
+   "v": 0.4458333333,
+   "dp": 0,
+   "unit": "pct",
+   "says": "still there, without the copied release",
+   "lo": 0.3639846743,
+   "hi": 0.5304347826,
+   "k": 107,
+   "n": 240
+  },
+  "p1.answer": {
+   "v": 1,
+   "dp": 0,
+   "unit": "",
+   "says": "P1"
+  },
+  "p2.answer": {
+   "v": 1,
+   "dp": 0,
+   "unit": "",
+   "says": "P2"
+  },
+  "p3.answer": {
+   "v": 1,
+   "dp": 0,
+   "unit": "",
+   "says": "P3"
+  },
+  "p4.answer": {
+   "v": 0.5,
+   "dp": 0,
+   "unit": "",
+   "says": "P4"
+  },
+  "pilot.inside": {
+   "v": 31,
+   "dp": 0,
+   "unit": "",
+   "says": "projects of the trial inside the frame"
+  },
+  "ranout": {
+   "v": 1410,
+   "dp": 0,
+   "unit": "",
+   "says": "counted certificates whose last day has passed"
+  },
+  "rate.after": {
+   "v": 0.2764227642,
+   "dp": 0,
+   "unit": "pct",
+   "says": "replaced in the 30 days after, of those open",
+   "k": 68,
+   "n": 246
+  },
+  "rate.before": {
+   "v": 0.02745098039,
+   "dp": 0,
+   "unit": "pct",
+   "says": "replaced in the 30 days before, of those open",
+   "k": 7,
+   "n": 255
+  },
+  "reader.openssl": {
+   "v": 2,
+   "dp": 0,
+   "unit": "",
+   "says": "certificates that only openssl could read"
+  },
+  "reader.ours": {
+   "v": 15,
+   "dp": 0,
+   "unit": "",
+   "says": "certificates that only our reader could read"
+  },
+  "reader.same": {
+   "v": 9597,
+   "dp": 0,
+   "unit": "",
+   "says": "last moments read the same by openssl",
+   "k": 9597,
+   "n": 9597
+  },
+  "recount.same": {
+   "v": 257,
+   "dp": 0,
+   "unit": "",
+   "says": "cases that a second count puts in the same group",
+   "k": 257,
+   "n": 257
+  },
+  "says.after": {
+   "v": 0.4117647059,
+   "dp": 0,
+   "unit": "pct",
+   "says": "commits that say expir, first 30 days after",
+   "lo": 0.28,
+   "hi": 0.546875,
+   "k": 28,
+   "n": 68
+  },
+  "says.before": {
+   "v": 0.2857142857,
+   "dp": 0,
+   "unit": "pct",
+   "says": "commits that say expir, before",
+   "lo": 0.0,
+   "hi": 0.7272727273,
+   "k": 2,
+   "n": 7
+  },
+  "says.gap": {
+   "v": 12.60504202,
+   "dp": 0,
+   "unit": "",
+   "says": "share saying expir after minus before, points",
+   "lo": -31.46853147,
+   "hi": 50.79365079
+  },
+  "still": {
+   "v": 0.4824902724,
+   "dp": 0,
+   "unit": "pct",
+   "says": "still there",
+   "lo": 0.3836734694,
+   "hi": 0.5882352941,
+   "k": 124,
+   "n": 257
+  },
+  "studied": {
+   "v": 322,
+   "dp": 0,
+   "unit": "",
+   "says": "projects whose history was read"
+  },
+  "toolarge": {
+   "v": 5,
+   "dp": 0,
+   "unit": "",
+   "says": "projects with more than 100,000 files, not read"
+  },
+  "week": {
+   "v": 0.8088235294,
+   "dp": 0,
+   "unit": "pct",
+   "says": "of the replacements in the first 30 days, those in the first 7",
+   "lo": 0.7164179104,
+   "hi": 0.8918918919,
+   "k": 55,
+   "n": 68
+  }
+ }
+}

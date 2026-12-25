@@ -1,0 +1,5181 @@
+{
+ "lead": "The past: 358 last days in 119 projects",
+ "scope": "A thread is one last day of a project’s test certificates. It ends where they were gone.",
+ "states": {
+  "early": {
+   "label": "gone more than 90 days before it",
+   "style": "trace",
+   "social": "gone long before"
+  },
+  "before": {
+   "label": "gone in the 90 days before it",
+   "style": "trace",
+   "social": "in the 90 days before"
+  },
+  "month": {
+   "label": "gone within 30 days after it",
+   "style": "alert",
+   "social": "in the 30 days after"
+  },
+  "later": {
+   "label": "gone later than that",
+   "style": "alert"
+  },
+  "still": {
+   "label": "still there today",
+   "style": "alert",
+   "social": "still there"
+  }
+ },
+ "order": [
+  "early",
+  "before",
+  "month",
+  "later",
+  "still"
+ ],
+ "count": "month",
+ "cases": [
+  {
+   "state": "later",
+   "start": -364.167,
+   "end": 4937.281,
+   "facet": "ran out in 2006",
+   "head": "One project, 1 certificate",
+   "said": [
+    "12 Apr 2006"
+   ],
+   "got": [
+    "taken out 13.5 years after the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "still",
+   "start": -356.997,
+   "end": 7063.76,
+   "facet": "ran out in 2007",
+   "head": "One project, 1 certificate",
+   "said": [
+    "23 Aug 2007"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "19.3 years after the last moment"
+  },
+  {
+   "state": "later",
+   "start": -364.99,
+   "end": 3186.261,
+   "facet": "ran out in 2007",
+   "head": "One project, 1 certificate",
+   "said": [
+    "19 Nov 2007"
+   ],
+   "got": [
+    "replaced 8.7 years after the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "still",
+   "start": -364.906,
+   "end": 6719.857,
+   "facet": "ran out in 2008",
+   "head": "One project, 1 certificate",
+   "said": [
+    "1 Aug 2008"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "18.4 years after the last moment"
+  },
+  {
+   "state": "later",
+   "start": -290.066,
+   "end": 1117.822,
+   "facet": "ran out in 2008",
+   "head": "One project, 1 certificate",
+   "said": [
+    "20 Dec 2008"
+   ],
+   "got": [
+    "replaced 3.1 years after the last moment"
+   ],
+   "got_end": "the commit says “expir…”"
+  },
+  {
+   "state": "still",
+   "start": -536.006,
+   "end": 6465.469,
+   "facet": "ran out in 2009",
+   "head": "One project, 1 certificate",
+   "said": [
+    "12 Apr 2009"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "17.7 years after the last moment"
+  },
+  {
+   "state": "later",
+   "start": -364.131,
+   "end": 5274.603,
+   "facet": "ran out in 2010",
+   "head": "One project, 1 certificate",
+   "said": [
+    "29 Mar 2010"
+   ],
+   "got": [
+    "taken out 14.4 years after the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "month",
+   "start": -1094.698,
+   "end": 2.077,
+   "facet": "ran out in 2010",
+   "head": "One project, 1 certificate",
+   "said": [
+    "21 Dec 2010"
+   ],
+   "got": [
+    "replaced 2 days after the last moment"
+   ],
+   "got_end": "the commit says “expir…”"
+  },
+  {
+   "state": "later",
+   "start": -348.896,
+   "end": 1103.913,
+   "facet": "ran out in 2011",
+   "head": "One project, 1 certificate",
+   "said": [
+    "31 Jan 2011"
+   ],
+   "got": [
+    "taken out 3.0 years after the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "still",
+   "start": -350.981,
+   "end": 5804.846,
+   "facet": "ran out in 2011",
+   "head": "One project, 1 certificate",
+   "said": [
+    "2 Feb 2011"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "15.9 years after the last moment"
+  },
+  {
+   "state": "later",
+   "start": -515.002,
+   "end": 233.789,
+   "facet": "ran out in 2011",
+   "head": "One project, 397 certificates",
+   "said": [
+    "19 Apr 2011"
+   ],
+   "got": [
+    "taken out 8 months after the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "later",
+   "start": -364.991,
+   "end": 2104.747,
+   "facet": "ran out in 2011",
+   "head": "One project, 1 certificate",
+   "said": [
+    "6 Oct 2011"
+   ],
+   "got": [
+    "replaced 5.8 years after the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "month",
+   "start": -361.667,
+   "end": 4.179,
+   "facet": "ran out in 2012",
+   "head": "One project, 3 certificates",
+   "said": [
+    "11 May 2012"
+   ],
+   "got": [
+    "taken out 4 days after the last moment"
+   ],
+   "got_end": "the commit says “expir…”"
+  },
+  {
+   "state": "later",
+   "start": -183.448,
+   "end": 162.047,
+   "facet": "ran out in 2013",
+   "head": "One project, 1 certificate",
+   "said": [
+    "28 Apr 2013"
+   ],
+   "got": [
+    "taken out 5 months after the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "later",
+   "start": -355.951,
+   "end": 2045.346,
+   "facet": "ran out in 2013",
+   "head": "One project, 1 certificate",
+   "said": [
+    "24 Jul 2013"
+   ],
+   "got": [
+    "replaced 5.6 years after the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "month",
+   "start": -1104.997,
+   "end": 1.643,
+   "facet": "ran out in 2014",
+   "head": "One project, 2 certificates",
+   "said": [
+    "1 Jan 2014"
+   ],
+   "got": [
+    "replaced 39 hours after the last moment"
+   ],
+   "got_end": "the commit says “expir…”"
+  },
+  {
+   "state": "month",
+   "start": -363.753,
+   "end": 4.256,
+   "facet": "ran out in 2014",
+   "head": "One project, 2 certificates",
+   "said": [
+    "30 May 2014"
+   ],
+   "got": [
+    "replaced 4 days after the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "later",
+   "start": -3419.157,
+   "end": 1882.291,
+   "facet": "ran out in 2014",
+   "head": "One project, 1 certificate",
+   "said": [
+    "23 Aug 2014"
+   ],
+   "got": [
+    "taken out 5.2 years after the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "later",
+   "start": -3424.156,
+   "end": 1877.292,
+   "facet": "ran out in 2014",
+   "head": "One project, 1 certificate",
+   "said": [
+    "28 Aug 2014"
+   ],
+   "got": [
+    "taken out 5.1 years after the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "month",
+   "start": -334.182,
+   "end": 12.536,
+   "facet": "ran out in 2014",
+   "head": "One project, 1 certificate",
+   "said": [
+    "21 Sep 2014"
+   ],
+   "got": [
+    "replaced 13 days after the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "early",
+   "start": -3093.244,
+   "end": -2340.748,
+   "facet": "ran out in 2014",
+   "head": "One project, 4 certificates",
+   "said": [
+    "23 Nov 2014"
+   ],
+   "got": [
+    "taken out 6.4 years before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "later",
+   "start": -1740.911,
+   "end": 266.103,
+   "facet": "ran out in 2015",
+   "head": "One project, 2 certificates",
+   "said": [
+    "28 Jan 2015"
+   ],
+   "got": [
+    "replaced 9 months after the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "month",
+   "start": -357.724,
+   "end": 10.855,
+   "facet": "ran out in 2015",
+   "head": "One project, 2 certificates",
+   "said": [
+    "2 Apr 2015"
+   ],
+   "got": [
+    "replaced 11 days after the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "still",
+   "start": -363.892,
+   "end": 4231.989,
+   "facet": "ran out in 2015",
+   "head": "One project, 1 certificate",
+   "said": [
+    "25 May 2015"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "11.6 years after the last moment"
+  },
+  {
+   "state": "later",
+   "start": -364.998,
+   "end": 39.862,
+   "facet": "ran out in 2015",
+   "head": "One project, 2 certificates",
+   "said": [
+    "4 Jun 2015"
+   ],
+   "got": [
+    "replaced 40 days after the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "month",
+   "start": -363.28,
+   "end": 3.067,
+   "facet": "ran out in 2015",
+   "head": "One project, 2 certificates",
+   "said": [
+    "4 Jul 2015"
+   ],
+   "got": [
+    "replaced 3 days after the last moment"
+   ],
+   "got_end": "the commit says “expir…”"
+  },
+  {
+   "state": "month",
+   "start": -360.788,
+   "end": 1.196,
+   "facet": "ran out in 2015",
+   "head": "One project, 2 certificates",
+   "said": [
+    "27 Aug 2015"
+   ],
+   "got": [
+    "replaced 29 hours after the last moment"
+   ],
+   "got_end": "the commit says “expir…”"
+  },
+  {
+   "state": "later",
+   "start": -651.658,
+   "end": 1796.771,
+   "facet": "ran out in 2015",
+   "head": "One project, 1 certificate",
+   "said": [
+    "16 Sep 2015"
+   ],
+   "got": [
+    "replaced 4.9 years after the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "still",
+   "start": -999.965,
+   "end": 4086.632,
+   "facet": "ran out in 2015",
+   "head": "One project, 2 certificates",
+   "said": [
+    "17 Oct 2015"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "11.2 years after the last moment"
+  },
+  {
+   "state": "still",
+   "start": -719.995,
+   "end": 3983.023,
+   "facet": "ran out in 2016",
+   "head": "One project, 1 certificate",
+   "said": [
+    "28 Jan 2016"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "10.9 years after the last moment"
+  },
+  {
+   "state": "month",
+   "start": -364.985,
+   "end": 2.987,
+   "facet": "ran out in 2016",
+   "head": "One project, 2 certificates",
+   "said": [
+    "12 Apr 2016"
+   ],
+   "got": [
+    "replaced 3 days after the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "still",
+   "start": -1005.448,
+   "end": 3903.97,
+   "facet": "ran out in 2016",
+   "head": "One project, 1 certificate",
+   "said": [
+    "17 Apr 2016"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "10.7 years after the last moment"
+  },
+  {
+   "state": "early",
+   "start": -1820.753,
+   "end": -1454.908,
+   "facet": "ran out in 2016",
+   "head": "One project, 1 certificate",
+   "said": [
+    "9 May 2016"
+   ],
+   "got": [
+    "taken out 4.0 years before the last moment"
+   ],
+   "got_end": "the commit says “expir…”"
+  },
+  {
+   "state": "early",
+   "start": -1093.75,
+   "end": -725.741,
+   "facet": "ran out in 2016",
+   "head": "One project, 1 certificate",
+   "said": [
+    "29 May 2016"
+   ],
+   "got": [
+    "replaced 24 months before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "before",
+   "start": -364.931,
+   "end": -28.665,
+   "facet": "ran out in 2016",
+   "head": "One project, 2 certificates",
+   "said": [
+    "6 Jul 2016"
+   ],
+   "got": [
+    "replaced 29 days before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "later",
+   "start": -338.275,
+   "end": 3547.598,
+   "facet": "ran out in 2016",
+   "head": "One project, 2 certificates",
+   "said": [
+    "3 Nov 2016"
+   ],
+   "got": [
+    "taken out 9.7 years after the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "later",
+   "start": -364.878,
+   "end": 205.189,
+   "facet": "ran out in 2016",
+   "head": "One project, 1 certificate",
+   "said": [
+    "19 Nov 2016"
+   ],
+   "got": [
+    "taken out 7 months after the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "still",
+   "start": -364.84,
+   "end": 3666.91,
+   "facet": "ran out in 2016",
+   "head": "One project, 1 certificate",
+   "said": [
+    "10 Dec 2016"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "10.0 years after the last moment"
+  },
+  {
+   "state": "later",
+   "start": -364.206,
+   "end": 2624.724,
+   "facet": "ran out in 2017",
+   "head": "One project, 4 certificates",
+   "said": [
+    "17 Mar 2017"
+   ],
+   "got": [
+    "taken out 7.2 years after the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "month",
+   "start": -364.951,
+   "end": 2.061,
+   "facet": "ran out in 2017",
+   "head": "One project, 2 certificates",
+   "said": [
+    "15 Apr 2017"
+   ],
+   "got": [
+    "replaced 2 days after the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "early",
+   "start": -346.919,
+   "end": -311.337,
+   "facet": "ran out in 2017",
+   "head": "One project, 1 certificate",
+   "said": [
+    "22 Apr 2017"
+   ],
+   "got": [
+    "replaced 10 months before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "early",
+   "start": -1094.997,
+   "end": -690.138,
+   "facet": "ran out in 2017",
+   "head": "One project, 1 certificate",
+   "said": [
+    "3 Jun 2017"
+   ],
+   "got": [
+    "replaced 23 months before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "early",
+   "start": -361.731,
+   "end": -226.041,
+   "facet": "ran out in 2017",
+   "head": "One project, 4 certificates",
+   "said": [
+    "4 Jun 2017"
+   ],
+   "got": [
+    "replaced 7 months before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "later",
+   "start": -358.951,
+   "end": 62.028,
+   "facet": "ran out in 2017",
+   "head": "One project, 1 certificate",
+   "said": [
+    "14 Jun 2017"
+   ],
+   "got": [
+    "replaced 2 months after the last moment"
+   ],
+   "got_end": "the commit says “expir…”"
+  },
+  {
+   "state": "still",
+   "start": -364.956,
+   "end": 3479.884,
+   "facet": "ran out in 2017",
+   "head": "One project, 1 certificate",
+   "said": [
+    "15 Jun 2017"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "9.5 years after the last moment"
+  },
+  {
+   "state": "before",
+   "start": -315.885,
+   "end": -8.931,
+   "facet": "ran out in 2017",
+   "head": "One project, 1 certificate",
+   "said": [
+    "21 Jun 2017"
+   ],
+   "got": [
+    "taken out 9 days before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "early",
+   "start": -363.935,
+   "end": -265.269,
+   "facet": "ran out in 2017",
+   "head": "One project, 1 certificate",
+   "said": [
+    "13 Jul 2017"
+   ],
+   "got": [
+    "replaced 9 months before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "month",
+   "start": -216.166,
+   "end": 0.787,
+   "facet": "ran out in 2017",
+   "head": "One project, 1 certificate",
+   "said": [
+    "15 Aug 2017"
+   ],
+   "got": [
+    "replaced 19 hours after the last moment"
+   ],
+   "got_end": "the commit says “expir…”"
+  },
+  {
+   "state": "still",
+   "start": -502.292,
+   "end": 3412.772,
+   "facet": "ran out in 2017",
+   "head": "One project, 1 certificate",
+   "said": [
+    "21 Aug 2017"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "9.3 years after the last moment"
+  },
+  {
+   "state": "early",
+   "start": -364.555,
+   "end": -320.3,
+   "facet": "ran out in 2017",
+   "head": "One project, 1 certificate",
+   "said": [
+    "6 Sep 2017"
+   ],
+   "got": [
+    "replaced 11 months before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "month",
+   "start": -351.962,
+   "end": 6.811,
+   "facet": "ran out in 2017",
+   "head": "One project, 2 certificates",
+   "said": [
+    "9 Sep 2017"
+   ],
+   "got": [
+    "replaced 7 days after the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "later",
+   "start": -364.998,
+   "end": 1252.726,
+   "facet": "ran out in 2017",
+   "head": "One project, 1 certificate",
+   "said": [
+    "25 Sep 2017"
+   ],
+   "got": [
+    "replaced 3.4 years after the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "month",
+   "start": -364.785,
+   "end": 6.009,
+   "facet": "ran out in 2017",
+   "head": "One project, 5 certificates",
+   "said": [
+    "21 Oct 2017"
+   ],
+   "got": [
+    "replaced 6 days after the last moment"
+   ],
+   "got_end": "the commit says “expir…”"
+  },
+  {
+   "state": "later",
+   "start": -380.0,
+   "end": 864.176,
+   "facet": "ran out in 2017",
+   "head": "One project, 1 certificate",
+   "said": [
+    "21 Oct 2017"
+   ],
+   "got": [
+    "replaced 2.4 years after the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "still",
+   "start": -2918.733,
+   "end": 3324.646,
+   "facet": "ran out in 2017",
+   "head": "One project, 3 certificates",
+   "said": [
+    "17 Nov 2017"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "9.1 years after the last moment"
+  },
+  {
+   "state": "still",
+   "start": -607.497,
+   "end": 3307.568,
+   "facet": "ran out in 2017",
+   "head": "One project, 1 certificate",
+   "said": [
+    "4 Dec 2017"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "9.1 years after the last moment"
+  },
+  {
+   "state": "early",
+   "start": -3649.701,
+   "end": -2552.927,
+   "facet": "ran out in 2017",
+   "head": "One project, 1 certificate",
+   "said": [
+    "19 Dec 2017"
+   ],
+   "got": [
+    "swapped for one that ends no later 7.0 years before the last moment"
+   ],
+   "got_end": "the commit says “expir…”"
+  },
+  {
+   "state": "still",
+   "start": -358.764,
+   "end": 3280.379,
+   "facet": "ran out in 2017",
+   "head": "One project, 1 certificate",
+   "said": [
+    "31 Dec 2017"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "9.0 years after the last moment"
+  },
+  {
+   "state": "still",
+   "start": -3536.766,
+   "end": 3263.518,
+   "facet": "ran out in 2018",
+   "head": "One project, 1 certificate",
+   "said": [
+    "17 Jan 2018"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "8.9 years after the last moment"
+  },
+  {
+   "state": "month",
+   "start": -353.565,
+   "end": 2.424,
+   "facet": "ran out in 2018",
+   "head": "One project, 1 certificate",
+   "said": [
+    "20 Jan 2018"
+   ],
+   "got": [
+    "replaced 2 days after the last moment"
+   ],
+   "got_end": "the commit says “expir…”"
+  },
+  {
+   "state": "still",
+   "start": -3541.897,
+   "end": 3258.387,
+   "facet": "ran out in 2018",
+   "head": "One project, 1 certificate",
+   "said": [
+    "22 Jan 2018"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "8.9 years after the last moment"
+  },
+  {
+   "state": "early",
+   "start": -1661.029,
+   "end": -1644.824,
+   "facet": "ran out in 2018",
+   "head": "One project, 1 certificate",
+   "said": [
+    "15 Feb 2018"
+   ],
+   "got": [
+    "taken out 4.5 years before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "month",
+   "start": -357.189,
+   "end": 0.297,
+   "facet": "ran out in 2018",
+   "head": "One project, 2 certificates",
+   "said": [
+    "16 Feb 2018"
+   ],
+   "got": [
+    "replaced 7 hours after the last moment"
+   ],
+   "got_end": "the commit says “expir…”"
+  },
+  {
+   "state": "still",
+   "start": -1759.002,
+   "end": 3231.321,
+   "facet": "ran out in 2018",
+   "head": "One project, 1 certificate",
+   "said": [
+    "18 Feb 2018"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "8.8 years after the last moment"
+  },
+  {
+   "state": "later",
+   "start": -349.841,
+   "end": 579.988,
+   "facet": "ran out in 2018",
+   "head": "One project, 2 certificates",
+   "said": [
+    "4 Apr 2018"
+   ],
+   "got": [
+    "replaced 19 months after the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "early",
+   "start": -364.999,
+   "end": -212.978,
+   "facet": "ran out in 2018",
+   "head": "One project, 2 certificates",
+   "said": [
+    "17 Apr 2018"
+   ],
+   "got": [
+    "replaced 7 months before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "early",
+   "start": -364.487,
+   "end": -181.458,
+   "facet": "ran out in 2018",
+   "head": "One project, 1 certificate",
+   "said": [
+    "26 Apr 2018"
+   ],
+   "got": [
+    "replaced 6 months before the last moment"
+   ],
+   "got_end": "the commit says “expir…”"
+  },
+  {
+   "state": "later",
+   "start": -364.822,
+   "end": 793.808,
+   "facet": "ran out in 2018",
+   "head": "One project, 1 certificate",
+   "said": [
+    "27 Apr 2018"
+   ],
+   "got": [
+    "replaced 2.2 years after the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "early",
+   "start": -954.735,
+   "end": -456.797,
+   "facet": "ran out in 2018",
+   "head": "One project, 1 certificate",
+   "said": [
+    "3 May 2018"
+   ],
+   "got": [
+    "taken out 15 months before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "early",
+   "start": -1094.93,
+   "end": -622.97,
+   "facet": "ran out in 2018",
+   "head": "One project, 2 certificates",
+   "said": [
+    "6 Jul 2018"
+   ],
+   "got": [
+    "replaced 20 months before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "still",
+   "start": -364.529,
+   "end": 3074.639,
+   "facet": "ran out in 2018",
+   "head": "One project, 1 certificate",
+   "said": [
+    "25 Jul 2018"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "8.4 years after the last moment"
+  },
+  {
+   "state": "before",
+   "start": -1094.965,
+   "end": -25.192,
+   "facet": "ran out in 2018",
+   "head": "One project, 2 certificates",
+   "said": [
+    "2 Aug 2018"
+   ],
+   "got": [
+    "replaced 25 days before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "month",
+   "start": -917.783,
+   "end": 16.658,
+   "facet": "ran out in 2018",
+   "head": "One project, 3 certificates",
+   "said": [
+    "21 Aug 2018"
+   ],
+   "got": [
+    "replaced 17 days after the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "later",
+   "start": -296.367,
+   "end": 647.962,
+   "facet": "ran out in 2018",
+   "head": "One project, 1 certificate",
+   "said": [
+    "23 Aug 2018"
+   ],
+   "got": [
+    "taken out 21 months after the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "early",
+   "start": -364.977,
+   "end": -152.861,
+   "facet": "ran out in 2018",
+   "head": "One project, 5 certificates",
+   "said": [
+    "27 Oct 2018"
+   ],
+   "got": [
+    "replaced 5 months before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "still",
+   "start": -356.874,
+   "end": 2978.236,
+   "facet": "ran out in 2018",
+   "head": "One project, 1 certificate",
+   "said": [
+    "29 Oct 2018"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "8.2 years after the last moment"
+  },
+  {
+   "state": "still",
+   "start": -360.439,
+   "end": 2960.499,
+   "facet": "ran out in 2018",
+   "head": "One project, 1 certificate",
+   "said": [
+    "16 Nov 2018"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "8.1 years after the last moment"
+  },
+  {
+   "state": "month",
+   "start": -2732.992,
+   "end": 1.811,
+   "facet": "ran out in 2018",
+   "head": "One project, 2 certificates",
+   "said": [
+    "1 Dec 2018"
+   ],
+   "got": [
+    "replaced 43 hours after the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "early",
+   "start": -323.093,
+   "end": -299.322,
+   "facet": "ran out in 2018",
+   "head": "One project, 3 certificates",
+   "said": [
+    "20 Dec 2018"
+   ],
+   "got": [
+    "taken out 10 months before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "still",
+   "start": -332.748,
+   "end": 2918.562,
+   "facet": "ran out in 2018",
+   "head": "One project, 1 certificate",
+   "said": [
+    "28 Dec 2018"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "8.0 years after the last moment"
+  },
+  {
+   "state": "month",
+   "start": -322.794,
+   "end": 1.465,
+   "facet": "ran out in 2019",
+   "head": "One project, 2 certificates",
+   "said": [
+    "1 Jan 2019"
+   ],
+   "got": [
+    "taken out 35 hours after the last moment"
+   ],
+   "got_end": "the commit says “expir…”"
+  },
+  {
+   "state": "month",
+   "start": -1824.991,
+   "end": 0.065,
+   "facet": "ran out in 2019",
+   "head": "One project, 2 certificates",
+   "said": [
+    "2 Jan 2019"
+   ],
+   "got": [
+    "replaced 2 hours after the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "still",
+   "start": -3599.918,
+   "end": 2881.838,
+   "facet": "ran out in 2019",
+   "head": "One project, 2 certificates",
+   "said": [
+    "3 Feb 2019"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "7.9 years after the last moment"
+  },
+  {
+   "state": "later",
+   "start": -363.978,
+   "end": 739.947,
+   "facet": "ran out in 2019",
+   "head": "One project, 1 certificate",
+   "said": [
+    "9 Feb 2019"
+   ],
+   "got": [
+    "replaced 2.0 years after the last moment"
+   ],
+   "got_end": "the commit says “expir…”"
+  },
+  {
+   "state": "still",
+   "start": -122.883,
+   "end": 2868.196,
+   "facet": "ran out in 2019",
+   "head": "One project, 1 certificate",
+   "said": [
+    "16 Feb 2019"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "7.9 years after the last moment"
+  },
+  {
+   "state": "still",
+   "start": -362.989,
+   "end": 2844.394,
+   "facet": "ran out in 2019",
+   "head": "One project, 1 certificate",
+   "said": [
+    "12 Mar 2019"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "7.8 years after the last moment"
+  },
+  {
+   "state": "month",
+   "start": -337.141,
+   "end": 0.336,
+   "facet": "ran out in 2019",
+   "head": "One project, 1 certificate",
+   "said": [
+    "20 Mar 2019"
+   ],
+   "got": [
+    "replaced 8 hours after the last moment"
+   ],
+   "got_end": "the commit says “expir…”"
+  },
+  {
+   "state": "later",
+   "start": -904.0,
+   "end": 340.176,
+   "facet": "ran out in 2019",
+   "head": "One project, 1 certificate",
+   "said": [
+    "29 Mar 2019"
+   ],
+   "got": [
+    "replaced 11 months after the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "month",
+   "start": -356.172,
+   "end": 0.577,
+   "facet": "ran out in 2019",
+   "head": "One project, 3 certificates",
+   "said": [
+    "11 Apr 2019"
+   ],
+   "got": [
+    "replaced 14 hours after the last moment"
+   ],
+   "got_end": "the commit says “expir…”"
+  },
+  {
+   "state": "still",
+   "start": -258.87,
+   "end": 2782.607,
+   "facet": "ran out in 2019",
+   "head": "One project, 1 certificate",
+   "said": [
+    "13 May 2019"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "7.6 years after the last moment"
+  },
+  {
+   "state": "still",
+   "start": -341.575,
+   "end": 2779.017,
+   "facet": "ran out in 2019",
+   "head": "One project, 1 certificate",
+   "said": [
+    "16 May 2019"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "7.6 years after the last moment"
+  },
+  {
+   "state": "later",
+   "start": -2747.977,
+   "end": 1214.18,
+   "facet": "ran out in 2019",
+   "head": "One project, 1 certificate",
+   "said": [
+    "26 May 2019"
+   ],
+   "got": [
+    "replaced 3.3 years after the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "month",
+   "start": -998.961,
+   "end": 19.126,
+   "facet": "ran out in 2019",
+   "head": "One project, 2 certificates",
+   "said": [
+    "28 Jul 2019"
+   ],
+   "got": [
+    "replaced 19 days after the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "month",
+   "start": -360.989,
+   "end": 5.732,
+   "facet": "ran out in 2019",
+   "head": "One project, 2 certificates",
+   "said": [
+    "9 Aug 2019"
+   ],
+   "got": [
+    "replaced 6 days after the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "still",
+   "start": -90.912,
+   "end": 2654.529,
+   "facet": "ran out in 2019",
+   "head": "One project, 1 certificate",
+   "said": [
+    "18 Sep 2019"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "7.3 years after the last moment"
+  },
+  {
+   "state": "early",
+   "start": -1824.208,
+   "end": -1812.49,
+   "facet": "ran out in 2019",
+   "head": "One project, 5 certificates",
+   "said": [
+    "24 Sep 2019"
+   ],
+   "got": [
+    "taken out 5.0 years before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "still",
+   "start": -355.217,
+   "end": 2636.164,
+   "facet": "ran out in 2019",
+   "head": "One project, 1 certificate",
+   "said": [
+    "6 Oct 2019"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "7.2 years after the last moment"
+  },
+  {
+   "state": "early",
+   "start": -1094.784,
+   "end": -723.993,
+   "facet": "ran out in 2019",
+   "head": "One project, 2 certificates",
+   "said": [
+    "21 Oct 2019"
+   ],
+   "got": [
+    "replaced 24 months before the last moment"
+   ],
+   "got_end": "the commit says “expir…”"
+  },
+  {
+   "state": "still",
+   "start": -1763.009,
+   "end": 2598.966,
+   "facet": "ran out in 2019",
+   "head": "One project, 1 certificate",
+   "said": [
+    "13 Nov 2019"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "7.1 years after the last moment"
+  },
+  {
+   "state": "later",
+   "start": -363.179,
+   "end": 167.688,
+   "facet": "ran out in 2019",
+   "head": "One project, 1 certificate",
+   "said": [
+    "13 Nov 2019"
+   ],
+   "got": [
+    "replaced 6 months after the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "before",
+   "start": -323.928,
+   "end": -20.462,
+   "facet": "ran out in 2019",
+   "head": "One project, 3 certificates",
+   "said": [
+    "6 Dec 2019"
+   ],
+   "got": [
+    "taken out 20 days before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "early",
+   "start": -928.905,
+   "end": -626.587,
+   "facet": "ran out in 2020",
+   "head": "One project, 1 certificate",
+   "said": [
+    "14 Jan 2020"
+   ],
+   "got": [
+    "taken out 21 months before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "later",
+   "start": -364.017,
+   "end": 45.994,
+   "facet": "ran out in 2020",
+   "head": "One project, 2 certificates",
+   "said": [
+    "23 Jan 2020"
+   ],
+   "got": [
+    "replaced 46 days after the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "early",
+   "start": -399.637,
+   "end": -389.52,
+   "facet": "ran out in 2020",
+   "head": "One project, 2 certificates",
+   "said": [
+    "4 Feb 2020"
+   ],
+   "got": [
+    "taken out 13 months before the last moment"
+   ],
+   "got_end": "the commit says “expir…”"
+  },
+  {
+   "state": "month",
+   "start": -360.476,
+   "end": 26.338,
+   "facet": "ran out in 2020",
+   "head": "One project, 1 certificate",
+   "said": [
+    "12 Feb 2020"
+   ],
+   "got": [
+    "replaced 26 days after the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "early",
+   "start": -1087.183,
+   "end": -729.697,
+   "facet": "ran out in 2020",
+   "head": "One project, 1 certificate",
+   "said": [
+    "16 Feb 2020"
+   ],
+   "got": [
+    "replaced 24 months before the last moment"
+   ],
+   "got_end": "the commit says “expir…”"
+  },
+  {
+   "state": "month",
+   "start": -202.963,
+   "end": 26.316,
+   "facet": "ran out in 2020",
+   "head": "One project, 2 certificates",
+   "said": [
+    "6 Mar 2020"
+   ],
+   "got": [
+    "replaced 26 days after the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "month",
+   "start": -335.818,
+   "end": 0.268,
+   "facet": "ran out in 2020",
+   "head": "One project, 1 certificate",
+   "said": [
+    "12 Mar 2020"
+   ],
+   "got": [
+    "replaced 6 hours after the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "still",
+   "start": -3637.964,
+   "end": 2475.181,
+   "facet": "ran out in 2020",
+   "head": "One project, 1 certificate",
+   "said": [
+    "15 Mar 2020"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "6.8 years after the last moment"
+  },
+  {
+   "state": "later",
+   "start": -3623.652,
+   "end": 126.876,
+   "facet": "ran out in 2020",
+   "head": "One project, 1 certificate",
+   "said": [
+    "7 Apr 2020"
+   ],
+   "got": [
+    "replaced 4 months after the last moment"
+   ],
+   "got_end": "the commit says “expir…”"
+  },
+  {
+   "state": "still",
+   "start": -3649.05,
+   "end": 2442.259,
+   "facet": "ran out in 2020",
+   "head": "One project, 1 certificate",
+   "said": [
+    "17 Apr 2020"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "6.7 years after the last moment"
+  },
+  {
+   "state": "early",
+   "start": -1094.484,
+   "end": -911.455,
+   "facet": "ran out in 2020",
+   "head": "One project, 4 certificates",
+   "said": [
+    "25 Apr 2020"
+   ],
+   "got": [
+    "replaced 2.5 years before the last moment"
+   ],
+   "got_end": "the commit says “expir…”"
+  },
+  {
+   "state": "later",
+   "start": -317.02,
+   "end": 1335.234,
+   "facet": "ran out in 2020",
+   "head": "One project, 1 certificate",
+   "said": [
+    "23 May 2020"
+   ],
+   "got": [
+    "taken out 3.7 years after the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "before",
+   "start": -358.479,
+   "end": -81.804,
+   "facet": "ran out in 2020",
+   "head": "One project, 1 certificate",
+   "said": [
+    "13 Jun 2020"
+   ],
+   "got": [
+    "taken out 3 months before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "early",
+   "start": -359.843,
+   "end": -279.758,
+   "facet": "ran out in 2020",
+   "head": "One project, 1 certificate",
+   "said": [
+    "6 Jul 2020"
+   ],
+   "got": [
+    "taken out 9 months before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "still",
+   "start": -361.621,
+   "end": 2361.42,
+   "facet": "ran out in 2020",
+   "head": "One project, 2 certificates",
+   "said": [
+    "7 Jul 2020"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "6.5 years after the last moment"
+  },
+  {
+   "state": "still",
+   "start": -1130.685,
+   "end": 2328.708,
+   "facet": "ran out in 2020",
+   "head": "One project, 3 certificates",
+   "said": [
+    "9 Aug 2020"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "6.4 years after the last moment"
+  },
+  {
+   "state": "month",
+   "start": -361.836,
+   "end": 1.291,
+   "facet": "ran out in 2020",
+   "head": "One project, 1 certificate",
+   "said": [
+    "12 Aug 2020"
+   ],
+   "got": [
+    "replaced 31 hours after the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "early",
+   "start": -1094.975,
+   "end": -882.868,
+   "facet": "ran out in 2020",
+   "head": "One project, 7 certificates",
+   "said": [
+    "26 Oct 2020"
+   ],
+   "got": [
+    "replaced 2.4 years before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "early",
+   "start": -1053.092,
+   "end": -1029.306,
+   "facet": "ran out in 2020",
+   "head": "One project, 1 certificate",
+   "said": [
+    "19 Dec 2020"
+   ],
+   "got": [
+    "taken out 2.8 years before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "still",
+   "start": -1814.018,
+   "end": 2174.193,
+   "facet": "ran out in 2021",
+   "head": "One project, 1 certificate",
+   "said": [
+    "10 Jan 2021"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "6.0 years after the last moment"
+  },
+  {
+   "state": "month",
+   "start": -1093.978,
+   "end": 9.948,
+   "facet": "ran out in 2021",
+   "head": "One project, 1 certificate",
+   "said": [
+    "8 Feb 2021"
+   ],
+   "got": [
+    "replaced 10 days after the last moment"
+   ],
+   "got_end": "the commit says “expir…”"
+  },
+  {
+   "state": "still",
+   "start": -552.374,
+   "end": 2141.386,
+   "facet": "ran out in 2021",
+   "head": "One project, 14 certificates",
+   "said": [
+    "12 Feb 2021"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "5.9 years after the last moment"
+  },
+  {
+   "state": "later",
+   "start": -1094.812,
+   "end": 66.744,
+   "facet": "ran out in 2021",
+   "head": "One project, 1 certificate",
+   "said": [
+    "16 Feb 2021"
+   ],
+   "got": [
+    "replaced 2 months after the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "later",
+   "start": -1089.368,
+   "end": 65.651,
+   "facet": "ran out in 2021",
+   "head": "One project, 3 certificates",
+   "said": [
+    "17 Feb 2021"
+   ],
+   "got": [
+    "replaced 2 months after the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "still",
+   "start": -364.894,
+   "end": 2121.086,
+   "facet": "ran out in 2021",
+   "head": "One project, 1 certificate",
+   "said": [
+    "4 Mar 2021"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "5.8 years after the last moment"
+  },
+  {
+   "state": "early",
+   "start": -362.69,
+   "end": -357.94,
+   "facet": "ran out in 2021",
+   "head": "One project, 1 certificate",
+   "said": [
+    "10 Mar 2021"
+   ],
+   "got": [
+    "taken out 12 months before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "month",
+   "start": -1824.206,
+   "end": 0.606,
+   "facet": "ran out in 2021",
+   "head": "One project, 1 certificate",
+   "said": [
+    "16 Mar 2021"
+   ],
+   "got": [
+    "replaced 15 hours after the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "still",
+   "start": -993.757,
+   "end": 2107.574,
+   "facet": "ran out in 2021",
+   "head": "One project, 1 certificate",
+   "said": [
+    "18 Mar 2021"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "5.8 years after the last moment"
+  },
+  {
+   "state": "later",
+   "start": -346.375,
+   "end": 1877.953,
+   "facet": "ran out in 2021",
+   "head": "One project, 1 certificate",
+   "said": [
+    "21 Mar 2021"
+   ],
+   "got": [
+    "replaced 5.1 years after the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "still",
+   "start": -357.064,
+   "end": 2101.159,
+   "facet": "ran out in 2021",
+   "head": "One project, 3 certificates",
+   "said": [
+    "24 Mar 2021"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "5.8 years after the last moment"
+  },
+  {
+   "state": "month",
+   "start": -364.883,
+   "end": 1.882,
+   "facet": "ran out in 2021",
+   "head": "One project, 4 certificates",
+   "said": [
+    "30 Mar 2021"
+   ],
+   "got": [
+    "taken out 45 hours after the last moment"
+   ],
+   "got_end": "the commit says “expir…”"
+  },
+  {
+   "state": "still",
+   "start": -601.616,
+   "end": 2092.143,
+   "facet": "ran out in 2021",
+   "head": "One project, 1 certificate",
+   "said": [
+    "2 Apr 2021"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "5.7 years after the last moment"
+  },
+  {
+   "state": "month",
+   "start": -349.913,
+   "end": 1.205,
+   "facet": "ran out in 2021",
+   "head": "One project, 2 certificates",
+   "said": [
+    "24 Apr 2021"
+   ],
+   "got": [
+    "replaced 29 hours after the last moment"
+   ],
+   "got_end": "the commit says “expir…”"
+  },
+  {
+   "state": "still",
+   "start": -359.81,
+   "end": 2043.187,
+   "facet": "ran out in 2021",
+   "head": "One project, 1 certificate",
+   "said": [
+    "21 May 2021"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "5.6 years after the last moment"
+  },
+  {
+   "state": "still",
+   "start": -1093.975,
+   "end": 2039.516,
+   "facet": "ran out in 2021",
+   "head": "One project, 7 certificates",
+   "said": [
+    "25 May 2021"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "5.6 years after the last moment"
+  },
+  {
+   "state": "later",
+   "start": -602.01,
+   "end": 176.224,
+   "facet": "ran out in 2021",
+   "head": "One project, 1 certificate",
+   "said": [
+    "14 Jun 2021"
+   ],
+   "got": [
+    "taken out 6 months after the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "early",
+   "start": -363.992,
+   "end": -299.178,
+   "facet": "ran out in 2021",
+   "head": "One project, 1 certificate",
+   "said": [
+    "28 Jun 2021"
+   ],
+   "got": [
+    "taken out 10 months before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "still",
+   "start": -360.235,
+   "end": 2002.189,
+   "facet": "ran out in 2021",
+   "head": "One project, 1 certificate",
+   "said": [
+    "1 Jul 2021"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "5.5 years after the last moment"
+  },
+  {
+   "state": "still",
+   "start": -360.933,
+   "end": 2001.491,
+   "facet": "ran out in 2021",
+   "head": "One project, 1 certificate",
+   "said": [
+    "2 Jul 2021"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "5.5 years after the last moment"
+  },
+  {
+   "state": "early",
+   "start": -1094.991,
+   "end": -957.845,
+   "facet": "ran out in 2021",
+   "head": "One project, 2 certificates",
+   "said": [
+    "7 Jul 2021"
+   ],
+   "got": [
+    "replaced 2.6 years before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "later",
+   "start": -364.965,
+   "end": 286.875,
+   "facet": "ran out in 2021",
+   "head": "One project, 1 certificate",
+   "said": [
+    "3 Sep 2021"
+   ],
+   "got": [
+    "taken out 9 months after the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "still",
+   "start": -326.609,
+   "end": 1937.213,
+   "facet": "ran out in 2021",
+   "head": "One project, 2 certificates",
+   "said": [
+    "4 Sep 2021"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "5.3 years after the last moment"
+  },
+  {
+   "state": "early",
+   "start": -1811.958,
+   "end": -1453.185,
+   "facet": "ran out in 2021",
+   "head": "One project, 1 certificate",
+   "said": [
+    "8 Sep 2021"
+   ],
+   "got": [
+    "replaced 4.0 years before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "early",
+   "start": -323.942,
+   "end": -125.617,
+   "facet": "ran out in 2021",
+   "head": "One project, 1 certificate",
+   "said": [
+    "29 Oct 2021"
+   ],
+   "got": [
+    "taken out 4 months before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "early",
+   "start": -263.965,
+   "end": -117.615,
+   "facet": "ran out in 2021",
+   "head": "One project, 3 certificates",
+   "said": [
+    "8 Nov 2021"
+   ],
+   "got": [
+    "taken out 4 months before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "early",
+   "start": -270.97,
+   "end": -124.618,
+   "facet": "ran out in 2021",
+   "head": "One project, 2 certificates",
+   "said": [
+    "15 Nov 2021"
+   ],
+   "got": [
+    "replaced 4 months before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "still",
+   "start": -1094.993,
+   "end": 1859.359,
+   "facet": "ran out in 2021",
+   "head": "One project, 1 certificate",
+   "said": [
+    "21 Nov 2021"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "5.1 years after the last moment"
+  },
+  {
+   "state": "month",
+   "start": -2972.192,
+   "end": 1.224,
+   "facet": "ran out in 2021",
+   "head": "One project, 1 certificate",
+   "said": [
+    "11 Dec 2021"
+   ],
+   "got": [
+    "taken out 29 hours after the last moment"
+   ],
+   "got_end": "the commit says “expir…”"
+  },
+  {
+   "state": "early",
+   "start": -995.266,
+   "end": -507.105,
+   "facet": "ran out in 2021",
+   "head": "One project, 1 certificate",
+   "said": [
+    "11 Dec 2021"
+   ],
+   "got": [
+    "taken out 17 months before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "still",
+   "start": -327.088,
+   "end": 1822.013,
+   "facet": "ran out in 2021",
+   "head": "One project, 1 certificate",
+   "said": [
+    "28 Dec 2021"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "5.0 years after the last moment"
+  },
+  {
+   "state": "later",
+   "start": -714.031,
+   "end": 63.674,
+   "facet": "ran out in 2022",
+   "head": "One project, 1 certificate",
+   "said": [
+    "21 Jan 2022"
+   ],
+   "got": [
+    "taken out 2 months after the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "still",
+   "start": -729.783,
+   "end": 1789.596,
+   "facet": "ran out in 2022",
+   "head": "One project, 1 certificate",
+   "said": [
+    "30 Jan 2022"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "4.9 years after the last moment"
+  },
+  {
+   "state": "still",
+   "start": -912.431,
+   "end": 1781.329,
+   "facet": "ran out in 2022",
+   "head": "One project, 1 certificate",
+   "said": [
+    "7 Feb 2022"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "4.9 years after the last moment"
+  },
+  {
+   "state": "later",
+   "start": -668.02,
+   "end": 60.665,
+   "facet": "ran out in 2022",
+   "head": "One project, 1 certificate",
+   "said": [
+    "6 Mar 2022"
+   ],
+   "got": [
+    "taken out 2 months after the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "still",
+   "start": -1092.985,
+   "end": 1750.488,
+   "facet": "ran out in 2022",
+   "head": "One project, 1 certificate",
+   "said": [
+    "10 Mar 2022"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "4.8 years after the last moment"
+  },
+  {
+   "state": "still",
+   "start": -363.687,
+   "end": 1745.63,
+   "facet": "ran out in 2022",
+   "head": "One project, 1 certificate",
+   "said": [
+    "15 Mar 2022"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "4.8 years after the last moment"
+  },
+  {
+   "state": "still",
+   "start": -1720.909,
+   "end": 1738.484,
+   "facet": "ran out in 2022",
+   "head": "One project, 3 certificates",
+   "said": [
+    "22 Mar 2022"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "4.8 years after the last moment"
+  },
+  {
+   "state": "later",
+   "start": -629.773,
+   "end": 1607.963,
+   "facet": "ran out in 2022",
+   "head": "One project, 1 certificate",
+   "said": [
+    "23 Mar 2022"
+   ],
+   "got": [
+    "replaced 4.4 years after the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "still",
+   "start": -722.124,
+   "end": 1736.099,
+   "facet": "ran out in 2022",
+   "head": "One project, 1 certificate",
+   "said": [
+    "24 Mar 2022"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "4.8 years after the last moment"
+  },
+  {
+   "state": "month",
+   "start": -364.868,
+   "end": 0.265,
+   "facet": "ran out in 2022",
+   "head": "One project, 4 certificates",
+   "said": [
+    "1 Apr 2022"
+   ],
+   "got": [
+    "replaced 6 hours after the last moment"
+   ],
+   "got_end": "the commit says “expir…”"
+  },
+  {
+   "state": "still",
+   "start": -1731.666,
+   "end": 1727.727,
+   "facet": "ran out in 2022",
+   "head": "One project, 1 certificate",
+   "said": [
+    "2 Apr 2022"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "4.7 years after the last moment"
+  },
+  {
+   "state": "still",
+   "start": -1005.318,
+   "end": 1688.442,
+   "facet": "ran out in 2022",
+   "head": "One project, 1 certificate",
+   "said": [
+    "11 May 2022"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "4.6 years after the last moment"
+  },
+  {
+   "state": "month",
+   "start": -3648.991,
+   "end": 6.643,
+   "facet": "ran out in 2022",
+   "head": "One project, 2 certificates",
+   "said": [
+    "12 May 2022"
+   ],
+   "got": [
+    "taken out 7 days after the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "month",
+   "start": -3649.088,
+   "end": 6.546,
+   "facet": "ran out in 2022",
+   "head": "One project, 2 certificates",
+   "said": [
+    "13 May 2022"
+   ],
+   "got": [
+    "replaced 7 days after the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "still",
+   "start": -1436.575,
+   "end": 1684.017,
+   "facet": "ran out in 2022",
+   "head": "One project, 1 certificate",
+   "said": [
+    "15 May 2022"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "4.6 years after the last moment"
+  },
+  {
+   "state": "early",
+   "start": -1081.701,
+   "end": -364.007,
+   "facet": "ran out in 2022",
+   "head": "One project, 1 certificate",
+   "said": [
+    "17 May 2022"
+   ],
+   "got": [
+    "replaced 12 months before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "month",
+   "start": -356.965,
+   "end": 0.733,
+   "facet": "ran out in 2022",
+   "head": "One project, 1 certificate",
+   "said": [
+    "8 Jun 2022"
+   ],
+   "got": [
+    "replaced 18 hours after the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "early",
+   "start": -2319.029,
+   "end": -1846.466,
+   "facet": "ran out in 2022",
+   "head": "One project, 1 certificate",
+   "said": [
+    "22 Jun 2022"
+   ],
+   "got": [
+    "replaced 5.1 years before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "month",
+   "start": -352.85,
+   "end": 0.777,
+   "facet": "ran out in 2022",
+   "head": "One project, 3 certificates",
+   "said": [
+    "21 Jul 2022"
+   ],
+   "got": [
+    "replaced 19 hours after the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "later",
+   "start": -998.059,
+   "end": 72.632,
+   "facet": "ran out in 2022",
+   "head": "One project, 3 certificates",
+   "said": [
+    "25 Jul 2022"
+   ],
+   "got": [
+    "replaced 2 months after the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "still",
+   "start": -336.699,
+   "end": 1608.694,
+   "facet": "ran out in 2022",
+   "head": "One project, 1 certificate",
+   "said": [
+    "30 Jul 2022"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "4.4 years after the last moment"
+  },
+  {
+   "state": "before",
+   "start": -355.814,
+   "end": -27.02,
+   "facet": "ran out in 2022",
+   "head": "One project, 1 certificate",
+   "said": [
+    "18 Aug 2022"
+   ],
+   "got": [
+    "replaced 27 days before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "month",
+   "start": -1020.284,
+   "end": 2.827,
+   "facet": "ran out in 2022",
+   "head": "One project, 1 certificate",
+   "said": [
+    "21 Aug 2022"
+   ],
+   "got": [
+    "replaced 3 days after the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "month",
+   "start": -357.057,
+   "end": 1.046,
+   "facet": "ran out in 2022",
+   "head": "One project, 3 certificates",
+   "said": [
+    "26 Aug 2022"
+   ],
+   "got": [
+    "replaced 25 hours after the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "early",
+   "start": -1889.075,
+   "end": -1296.463,
+   "facet": "ran out in 2022",
+   "head": "One project, 3 certificates",
+   "said": [
+    "6 Sep 2022"
+   ],
+   "got": [
+    "taken out 3.5 years before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "still",
+   "start": -1083.977,
+   "end": 1568.38,
+   "facet": "ran out in 2022",
+   "head": "One project, 1 certificate",
+   "said": [
+    "8 Sep 2022"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "4.3 years after the last moment"
+  },
+  {
+   "state": "month",
+   "start": -363.134,
+   "end": 0.041,
+   "facet": "ran out in 2022",
+   "head": "One project, 1 certificate",
+   "said": [
+    "19 Oct 2022"
+   ],
+   "got": [
+    "replaced 1 hours after the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "later",
+   "start": -319.13,
+   "end": 1380.912,
+   "facet": "ran out in 2022",
+   "head": "One project, 1 certificate",
+   "said": [
+    "24 Oct 2022"
+   ],
+   "got": [
+    "replaced 3.8 years after the last moment"
+   ],
+   "got_end": "the commit says “expir…”"
+  },
+  {
+   "state": "early",
+   "start": -360.7,
+   "end": -290.591,
+   "facet": "ran out in 2022",
+   "head": "One project, 1 certificate",
+   "said": [
+    "29 Oct 2022"
+   ],
+   "got": [
+    "replaced 10 months before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "still",
+   "start": -1950.891,
+   "end": 1508.502,
+   "facet": "ran out in 2022",
+   "head": "One project, 3 certificates",
+   "said": [
+    "7 Nov 2022"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "4.1 years after the last moment"
+  },
+  {
+   "state": "still",
+   "start": -147.735,
+   "end": 1493.259,
+   "facet": "ran out in 2022",
+   "head": "One project, 1 certificate",
+   "said": [
+    "22 Nov 2022"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "4.1 years after the last moment"
+  },
+  {
+   "state": "early",
+   "start": -1997.857,
+   "end": -1733.458,
+   "facet": "ran out in 2022",
+   "head": "One project, 12 certificates",
+   "said": [
+    "11 Dec 2022"
+   ],
+   "got": [
+    "replaced 4.7 years before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "still",
+   "start": -316.081,
+   "end": 1454.509,
+   "facet": "ran out in 2022",
+   "head": "One project, 1 certificate",
+   "said": [
+    "31 Dec 2022"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "4.0 years after the last moment"
+  },
+  {
+   "state": "early",
+   "start": -1496.436,
+   "end": -1319.74,
+   "facet": "ran out in 2023",
+   "head": "One project, 1 certificate",
+   "said": [
+    "1 Jan 2023"
+   ],
+   "got": [
+    "taken out 3.6 years before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "early",
+   "start": -354.35,
+   "end": -179.342,
+   "facet": "ran out in 2023",
+   "head": "One project, 1 certificate",
+   "said": [
+    "17 Jan 2023"
+   ],
+   "got": [
+    "replaced 6 months before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "still",
+   "start": -344.062,
+   "end": 1426.529,
+   "facet": "ran out in 2023",
+   "head": "One project, 1 certificate",
+   "said": [
+    "28 Jan 2023"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "3.9 years after the last moment"
+  },
+  {
+   "state": "still",
+   "start": -3544.639,
+   "end": 1385.374,
+   "facet": "ran out in 2023",
+   "head": "One project, 1 certificate",
+   "said": [
+    "10 Mar 2023"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "3.8 years after the last moment"
+  },
+  {
+   "state": "still",
+   "start": -364.97,
+   "end": 1383.394,
+   "facet": "ran out in 2023",
+   "head": "One project, 1 certificate",
+   "said": [
+    "12 Mar 2023"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "3.8 years after the last moment"
+  },
+  {
+   "state": "before",
+   "start": -364.232,
+   "end": -55.209,
+   "facet": "ran out in 2023",
+   "head": "One project, 1 certificate",
+   "said": [
+    "27 Mar 2023"
+   ],
+   "got": [
+    "taken out 55 days before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "month",
+   "start": -364.998,
+   "end": 0.845,
+   "facet": "ran out in 2023",
+   "head": "One project, 4 certificates",
+   "said": [
+    "1 Apr 2023"
+   ],
+   "got": [
+    "replaced 20 hours after the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "month",
+   "start": -1385.98,
+   "end": 0.816,
+   "facet": "ran out in 2023",
+   "head": "One project, 5 certificates",
+   "said": [
+    "18 Apr 2023"
+   ],
+   "got": [
+    "replaced 20 hours after the last moment"
+   ],
+   "got_end": "the commit says “expir…”"
+  },
+  {
+   "state": "before",
+   "start": -1393.79,
+   "end": -6.994,
+   "facet": "ran out in 2023",
+   "head": "One project, 1 certificate",
+   "said": [
+    "26 Apr 2023"
+   ],
+   "got": [
+    "replaced 7 days before the last moment"
+   ],
+   "got_end": "the commit says “expir…”"
+  },
+  {
+   "state": "before",
+   "start": -1408.886,
+   "end": -22.09,
+   "facet": "ran out in 2023",
+   "head": "One project, 1 certificate",
+   "said": [
+    "11 May 2023"
+   ],
+   "got": [
+    "replaced 22 days before the last moment"
+   ],
+   "got_end": "the commit says “expir…”"
+  },
+  {
+   "state": "early",
+   "start": -3647.018,
+   "end": -2565.931,
+   "facet": "ran out in 2023",
+   "head": "One project, 1 certificate",
+   "said": [
+    "12 Jun 2023"
+   ],
+   "got": [
+    "replaced 7.0 years before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "early",
+   "start": -1444.698,
+   "end": -1440.302,
+   "facet": "ran out in 2023",
+   "head": "One project, 3 certificates",
+   "said": [
+    "25 Jun 2023"
+   ],
+   "got": [
+    "replaced 3.9 years before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "early",
+   "start": -1677.199,
+   "end": -1205.083,
+   "facet": "ran out in 2023",
+   "head": "One project, 1 certificate",
+   "said": [
+    "11 Jul 2023"
+   ],
+   "got": [
+    "taken out 3.3 years before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "early",
+   "start": -1463.766,
+   "end": -1459.37,
+   "facet": "ran out in 2023",
+   "head": "One project, 10 certificates",
+   "said": [
+    "14 Jul 2023"
+   ],
+   "got": [
+    "replaced 4.0 years before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "still",
+   "start": -364.803,
+   "end": 1256.692,
+   "facet": "ran out in 2023",
+   "head": "One project, 1 certificate",
+   "said": [
+    "17 Jul 2023"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "3.4 years after the last moment"
+  },
+  {
+   "state": "early",
+   "start": -1469.867,
+   "end": -1465.475,
+   "facet": "ran out in 2023",
+   "head": "One project, 11 certificates",
+   "said": [
+    "20 Jul 2023"
+   ],
+   "got": [
+    "replaced 4.0 years before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "later",
+   "start": -364.937,
+   "end": 397.013,
+   "facet": "ran out in 2023",
+   "head": "One project, 5 certificates",
+   "said": [
+    "22 Jul 2023"
+   ],
+   "got": [
+    "replaced 13 months after the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "early",
+   "start": -2899.846,
+   "end": -2851.007,
+   "facet": "ran out in 2023",
+   "head": "One project, 3 certificates",
+   "said": [
+    "4 Aug 2023"
+   ],
+   "got": [
+    "replaced 7.8 years before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "early",
+   "start": -3625.1,
+   "end": -3279.003,
+   "facet": "ran out in 2023",
+   "head": "One project, 2 certificates",
+   "said": [
+    "6 Aug 2023"
+   ],
+   "got": [
+    "taken out 9.0 years before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "still",
+   "start": -1458.147,
+   "end": 1235.613,
+   "facet": "ran out in 2023",
+   "head": "One project, 1 certificate",
+   "said": [
+    "7 Aug 2023"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "3.4 years after the last moment"
+  },
+  {
+   "state": "early",
+   "start": -1820.989,
+   "end": -1454.268,
+   "facet": "ran out in 2023",
+   "head": "One project, 1 certificate",
+   "said": [
+    "8 Aug 2023"
+   ],
+   "got": [
+    "replaced 4.0 years before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "early",
+   "start": -2910.097,
+   "end": -2861.258,
+   "facet": "ran out in 2023",
+   "head": "One project, 3 certificates",
+   "said": [
+    "14 Aug 2023"
+   ],
+   "got": [
+    "replaced 7.8 years before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "later",
+   "start": -1092.331,
+   "end": 198.798,
+   "facet": "ran out in 2023",
+   "head": "One project, 1 certificate",
+   "said": [
+    "14 Aug 2023"
+   ],
+   "got": [
+    "replaced 7 months after the last moment"
+   ],
+   "got_end": "the commit says “expir…”"
+  },
+  {
+   "state": "month",
+   "start": -749.047,
+   "end": 1.47,
+   "facet": "ran out in 2023",
+   "head": "One project, 1 certificate",
+   "said": [
+    "14 Aug 2023"
+   ],
+   "got": [
+    "replaced 35 hours after the last moment"
+   ],
+   "got_end": "the commit says “expir…”"
+  },
+  {
+   "state": "early",
+   "start": -1999.56,
+   "end": -1874.096,
+   "facet": "ran out in 2023",
+   "head": "One project, 24 certificates",
+   "said": [
+    "3 Sep 2023"
+   ],
+   "got": [
+    "replaced 5.1 years before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "early",
+   "start": -1521.837,
+   "end": -1517.442,
+   "facet": "ran out in 2023",
+   "head": "One project, 116 certificates",
+   "said": [
+    "10 Sep 2023"
+   ],
+   "got": [
+    "replaced 4.2 years before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "still",
+   "start": -1504.419,
+   "end": 1189.34,
+   "facet": "ran out in 2023",
+   "head": "One project, 14 certificates",
+   "said": [
+    "22 Sep 2023"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "3.3 years after the last moment"
+  },
+  {
+   "state": "still",
+   "start": -2286.312,
+   "end": 1173.082,
+   "facet": "ran out in 2023",
+   "head": "One project, 2 certificates",
+   "said": [
+    "8 Oct 2023"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "3.2 years after the last moment"
+  },
+  {
+   "state": "later",
+   "start": -3649.873,
+   "end": 911.072,
+   "facet": "ran out in 2023",
+   "head": "One project, 1 certificate",
+   "said": [
+    "15 Oct 2023"
+   ],
+   "got": [
+    "taken out 2.5 years after the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "early",
+   "start": -364.993,
+   "end": -281.061,
+   "facet": "ran out in 2023",
+   "head": "One project, 1 certificate",
+   "said": [
+    "19 Oct 2023"
+   ],
+   "got": [
+    "taken out 9 months before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "still",
+   "start": -729.034,
+   "end": 1141.529,
+   "facet": "ran out in 2023",
+   "head": "One project, 1 certificate",
+   "said": [
+    "9 Nov 2023"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "3.1 years after the last moment"
+  },
+  {
+   "state": "early",
+   "start": -1823.178,
+   "end": -1292.31,
+   "facet": "ran out in 2023",
+   "head": "One project, 1 certificate",
+   "said": [
+    "12 Nov 2023"
+   ],
+   "got": [
+    "replaced 3.5 years before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "still",
+   "start": -718.8,
+   "end": 1129.427,
+   "facet": "ran out in 2023",
+   "head": "One project, 1 certificate",
+   "said": [
+    "21 Nov 2023"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "3.1 years after the last moment"
+  },
+  {
+   "state": "still",
+   "start": -3590.13,
+   "end": 1099.703,
+   "facet": "ran out in 2023",
+   "head": "One project, 2 certificates",
+   "said": [
+    "21 Dec 2023"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "3.0 years after the last moment"
+  },
+  {
+   "state": "early",
+   "start": -1992.211,
+   "end": -759.148,
+   "facet": "ran out in 2023",
+   "head": "One project, 24 certificates",
+   "said": [
+    "30 Dec 2023"
+   ],
+   "got": [
+    "replaced 2.1 years before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "month",
+   "start": -1824.993,
+   "end": 0.37,
+   "facet": "ran out in 2024",
+   "head": "One project, 2 certificates",
+   "said": [
+    "1 Jan 2024"
+   ],
+   "got": [
+    "replaced 9 hours after the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "still",
+   "start": -1622.328,
+   "end": 1071.432,
+   "facet": "ran out in 2024",
+   "head": "One project, 8 certificates",
+   "said": [
+    "18 Jan 2024"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "2.9 years after the last moment"
+  },
+  {
+   "state": "still",
+   "start": -1626.18,
+   "end": 1067.58,
+   "facet": "ran out in 2024",
+   "head": "One project, 1 certificate",
+   "said": [
+    "22 Jan 2024"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "2.9 years after the last moment"
+  },
+  {
+   "state": "early",
+   "start": -1664.43,
+   "end": -652.293,
+   "facet": "ran out in 2024",
+   "head": "One project, 127 certificates",
+   "said": [
+    "31 Jan 2024"
+   ],
+   "got": [
+    "replaced 21 months before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "early",
+   "start": -339.019,
+   "end": -284.0,
+   "facet": "ran out in 2024",
+   "head": "One project, 1 certificate",
+   "said": [
+    "17 Feb 2024"
+   ],
+   "got": [
+    "replaced 9 months before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "still",
+   "start": -364.657,
+   "end": 1039.743,
+   "facet": "ran out in 2024",
+   "head": "One project, 1 certificate",
+   "said": [
+    "19 Feb 2024"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "2.8 years after the last moment"
+  },
+  {
+   "state": "early",
+   "start": -341.492,
+   "end": -286.473,
+   "facet": "ran out in 2024",
+   "head": "One project, 1 certificate",
+   "said": [
+    "19 Feb 2024"
+   ],
+   "got": [
+    "replaced 9 months before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "early",
+   "start": -3645.923,
+   "end": -2222.754,
+   "facet": "ran out in 2024",
+   "head": "One project, 5 certificates",
+   "said": [
+    "2 Mar 2024"
+   ],
+   "got": [
+    "taken out 6.1 years before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "early",
+   "start": -727.981,
+   "end": -699.894,
+   "facet": "ran out in 2024",
+   "head": "One project, 1 certificate",
+   "said": [
+    "12 Mar 2024"
+   ],
+   "got": [
+    "replaced 23 months before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "still",
+   "start": -1687.151,
+   "end": 1006.609,
+   "facet": "ran out in 2024",
+   "head": "One project, 1 certificate",
+   "said": [
+    "23 Mar 2024"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "2.8 years after the last moment"
+  },
+  {
+   "state": "still",
+   "start": -345.948,
+   "end": 1001.378,
+   "facet": "ran out in 2024",
+   "head": "One project, 2 certificates",
+   "said": [
+    "28 Mar 2024"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "2.7 years after the last moment"
+  },
+  {
+   "state": "early",
+   "start": -730.084,
+   "end": -716.043,
+   "facet": "ran out in 2024",
+   "head": "One project, 1 certificate",
+   "said": [
+    "28 Mar 2024"
+   ],
+   "got": [
+    "replaced 24 months before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "still",
+   "start": -1693.374,
+   "end": 1000.386,
+   "facet": "ran out in 2024",
+   "head": "One project, 1 certificate",
+   "said": [
+    "29 Mar 2024"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "2.7 years after the last moment"
+  },
+  {
+   "state": "early",
+   "start": -752.834,
+   "end": -675.336,
+   "facet": "ran out in 2024",
+   "head": "One project, 1 certificate",
+   "said": [
+    "30 Mar 2024"
+   ],
+   "got": [
+    "taken out 22 months before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "early",
+   "start": -3642.724,
+   "end": -3274.145,
+   "facet": "ran out in 2024",
+   "head": "One project, 1 certificate",
+   "said": [
+    "30 Mar 2024"
+   ],
+   "got": [
+    "replaced 9.0 years before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "month",
+   "start": -364.988,
+   "end": 1.27,
+   "facet": "ran out in 2024",
+   "head": "One project, 4 certificates",
+   "said": [
+    "1 Apr 2024"
+   ],
+   "got": [
+    "replaced 30 hours after the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "early",
+   "start": -756.949,
+   "end": -679.45,
+   "facet": "ran out in 2024",
+   "head": "One project, 1 certificate",
+   "said": [
+    "3 Apr 2024"
+   ],
+   "got": [
+    "taken out 22 months before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "month",
+   "start": -352.796,
+   "end": 6.055,
+   "facet": "ran out in 2024",
+   "head": "One project, 2 certificates",
+   "said": [
+    "5 Apr 2024"
+   ],
+   "got": [
+    "replaced 6 days after the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "month",
+   "start": -1824.85,
+   "end": 5.254,
+   "facet": "ran out in 2024",
+   "head": "One project, 5 certificates",
+   "said": [
+    "6 Apr 2024"
+   ],
+   "got": [
+    "replaced 5 days after the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "still",
+   "start": -1701.124,
+   "end": 992.636,
+   "facet": "ran out in 2024",
+   "head": "One project, 11 certificates",
+   "said": [
+    "6 Apr 2024"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "2.7 years after the last moment"
+  },
+  {
+   "state": "still",
+   "start": -1702.482,
+   "end": 991.277,
+   "facet": "ran out in 2024",
+   "head": "One project, 5 certificates",
+   "said": [
+    "7 Apr 2024"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "2.7 years after the last moment"
+  },
+  {
+   "state": "early",
+   "start": -364.935,
+   "end": -146.736,
+   "facet": "ran out in 2024",
+   "head": "One project, 1 certificate",
+   "said": [
+    "23 Apr 2024"
+   ],
+   "got": [
+    "replaced 5 months before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "month",
+   "start": -1820.646,
+   "end": 19.248,
+   "facet": "ran out in 2024",
+   "head": "One project, 1 certificate",
+   "said": [
+    "24 Apr 2024"
+   ],
+   "got": [
+    "replaced 19 days after the last moment"
+   ],
+   "got_end": "the commit says “expir…”"
+  },
+  {
+   "state": "month",
+   "start": -364.081,
+   "end": 1.089,
+   "facet": "ran out in 2024",
+   "head": "One project, 2 certificates",
+   "said": [
+    "30 Apr 2024"
+   ],
+   "got": [
+    "replaced 26 hours after the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "month",
+   "start": -364.962,
+   "end": 0.153,
+   "facet": "ran out in 2024",
+   "head": "One project, 2 certificates",
+   "said": [
+    "1 May 2024"
+   ],
+   "got": [
+    "replaced 4 hours after the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "still",
+   "start": -1731.908,
+   "end": 954.034,
+   "facet": "ran out in 2024",
+   "head": "One project, 1 certificate",
+   "said": [
+    "14 May 2024"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "2.6 years after the last moment"
+  },
+  {
+   "state": "early",
+   "start": -1812.701,
+   "end": -784.271,
+   "facet": "ran out in 2024",
+   "head": "One project, 3 certificates",
+   "said": [
+    "17 May 2024"
+   ],
+   "got": [
+    "taken out 2.1 years before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "before",
+   "start": -1717.729,
+   "end": -15.54,
+   "facet": "ran out in 2024",
+   "head": "One project, 1 certificate",
+   "said": [
+    "30 May 2024"
+   ],
+   "got": [
+    "replaced 16 days before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "still",
+   "start": -1758.424,
+   "end": 935.335,
+   "facet": "ran out in 2024",
+   "head": "One project, 1 certificate",
+   "said": [
+    "2 Jun 2024"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "2.6 years after the last moment"
+  },
+  {
+   "state": "month",
+   "start": -773.557,
+   "end": 0.328,
+   "facet": "ran out in 2024",
+   "head": "One project, 1 certificate",
+   "said": [
+    "7 Jun 2024"
+   ],
+   "got": [
+    "replaced 8 hours after the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "before",
+   "start": -310.679,
+   "end": -29.809,
+   "facet": "ran out in 2024",
+   "head": "One project, 3 certificates",
+   "said": [
+    "7 Jun 2024"
+   ],
+   "got": [
+    "replaced 30 days before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "still",
+   "start": -1915.79,
+   "end": 925.285,
+   "facet": "ran out in 2024",
+   "head": "One project, 1 certificate",
+   "said": [
+    "12 Jun 2024"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "2.5 years after the last moment"
+  },
+  {
+   "state": "still",
+   "start": -1774.182,
+   "end": 919.578,
+   "facet": "ran out in 2024",
+   "head": "One project, 5 certificates",
+   "said": [
+    "18 Jun 2024"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "2.5 years after the last moment"
+  },
+  {
+   "state": "month",
+   "start": -999.885,
+   "end": 1.636,
+   "facet": "ran out in 2024",
+   "head": "One project, 3 certificates",
+   "said": [
+    "15 Jul 2024"
+   ],
+   "got": [
+    "replaced 39 hours after the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "still",
+   "start": -704.192,
+   "end": 880.17,
+   "facet": "ran out in 2024",
+   "head": "One project, 2 certificates",
+   "said": [
+    "27 Jul 2024"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "2.4 years after the last moment"
+  },
+  {
+   "state": "still",
+   "start": -1810.943,
+   "end": 876.472,
+   "facet": "ran out in 2024",
+   "head": "One project, 2 certificates",
+   "said": [
+    "31 Jul 2024"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "2.4 years after the last moment"
+  },
+  {
+   "state": "month",
+   "start": -362.295,
+   "end": 0.05,
+   "facet": "ran out in 2024",
+   "head": "One project, 3 certificates",
+   "said": [
+    "31 Jul 2024"
+   ],
+   "got": [
+    "replaced 1 hours after the last moment"
+   ],
+   "got_end": "the commit says “expir…”"
+  },
+  {
+   "state": "still",
+   "start": -1818.922,
+   "end": 874.838,
+   "facet": "ran out in 2024",
+   "head": "One project, 1 certificate",
+   "said": [
+    "2 Aug 2024"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "2.4 years after the last moment"
+  },
+  {
+   "state": "early",
+   "start": -1822.075,
+   "end": -1479.887,
+   "facet": "ran out in 2024",
+   "head": "One project, 3 certificates",
+   "said": [
+    "10 Aug 2024"
+   ],
+   "got": [
+    "taken out 4.1 years before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "month",
+   "start": -817.139,
+   "end": 0.317,
+   "facet": "ran out in 2024",
+   "head": "One project, 3 certificates",
+   "said": [
+    "19 Aug 2024"
+   ],
+   "got": [
+    "replaced 8 hours after the last moment"
+   ],
+   "got_end": "the commit says “expir…”"
+  },
+  {
+   "state": "early",
+   "start": -2398.137,
+   "end": -1559.14,
+   "facet": "ran out in 2024",
+   "head": "One project, 3 certificates",
+   "said": [
+    "27 Aug 2024"
+   ],
+   "got": [
+    "replaced 4.3 years before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "later",
+   "start": -167.26,
+   "end": 266.964,
+   "facet": "ran out in 2024",
+   "head": "One project, 1 certificate",
+   "said": [
+    "3 Sep 2024"
+   ],
+   "got": [
+    "taken out 9 months after the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "month",
+   "start": -721.753,
+   "end": 2.741,
+   "facet": "ran out in 2024",
+   "head": "One project, 2 certificates",
+   "said": [
+    "14 Sep 2024"
+   ],
+   "got": [
+    "replaced 3 days after the last moment"
+   ],
+   "got_end": "the commit says “expir…”"
+  },
+  {
+   "state": "early",
+   "start": -3640.618,
+   "end": -3609.784,
+   "facet": "ran out in 2024",
+   "head": "One project, 1 certificate",
+   "said": [
+    "21 Sep 2024"
+   ],
+   "got": [
+    "replaced 9.9 years before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "early",
+   "start": -3649.208,
+   "end": -3637.49,
+   "facet": "ran out in 2024",
+   "head": "One project, 3 certificates",
+   "said": [
+    "22 Sep 2024"
+   ],
+   "got": [
+    "taken out 10.0 years before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "still",
+   "start": -1606.68,
+   "end": 806.397,
+   "facet": "ran out in 2024",
+   "head": "One project, 1 certificate",
+   "said": [
+    "9 Oct 2024"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "2.2 years after the last moment"
+  },
+  {
+   "state": "still",
+   "start": -352.988,
+   "end": 803.474,
+   "facet": "ran out in 2024",
+   "head": "One project, 1 certificate",
+   "said": [
+    "12 Oct 2024"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "2.2 years after the last moment"
+  },
+  {
+   "state": "month",
+   "start": -362.982,
+   "end": 1.587,
+   "facet": "ran out in 2024",
+   "head": "One project, 1 certificate",
+   "said": [
+    "14 Oct 2024"
+   ],
+   "got": [
+    "replaced 38 hours after the last moment"
+   ],
+   "got_end": "the commit says “expir…”"
+  },
+  {
+   "state": "still",
+   "start": -355.979,
+   "end": 800.484,
+   "facet": "ran out in 2024",
+   "head": "One project, 3 certificates",
+   "said": [
+    "15 Oct 2024"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "2.2 years after the last moment"
+  },
+  {
+   "state": "early",
+   "start": -718.007,
+   "end": -717.883,
+   "facet": "ran out in 2024",
+   "head": "One project, 2 certificates",
+   "said": [
+    "15 Oct 2024"
+   ],
+   "got": [
+    "taken out 24 months before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "still",
+   "start": -234.812,
+   "end": 768.568,
+   "facet": "ran out in 2024",
+   "head": "One project, 2 certificates",
+   "said": [
+    "16 Nov 2024"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "2.1 years after the last moment"
+  },
+  {
+   "state": "early",
+   "start": -357.921,
+   "end": -209.179,
+   "facet": "ran out in 2024",
+   "head": "One project, 1 certificate",
+   "said": [
+    "20 Nov 2024"
+   ],
+   "got": [
+    "replaced 7 months before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "early",
+   "start": -807.995,
+   "end": -347.279,
+   "facet": "ran out in 2024",
+   "head": "One project, 2 certificates",
+   "said": [
+    "25 Nov 2024"
+   ],
+   "got": [
+    "replaced 11 months before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "month",
+   "start": -360.879,
+   "end": 5.012,
+   "facet": "ran out in 2024",
+   "head": "One project, 1 certificate",
+   "said": [
+    "26 Nov 2024"
+   ],
+   "got": [
+    "taken out 5 days after the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "month",
+   "start": -3649.116,
+   "end": 1.854,
+   "facet": "ran out in 2024",
+   "head": "One project, 1 certificate",
+   "said": [
+    "7 Dec 2024"
+   ],
+   "got": [
+    "replaced 44 hours after the last moment"
+   ],
+   "got_end": "the commit says “expir…”"
+  },
+  {
+   "state": "still",
+   "start": -326.863,
+   "end": 744.787,
+   "facet": "ran out in 2024",
+   "head": "One project, 1 certificate",
+   "said": [
+    "10 Dec 2024"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "2.0 years after the last moment"
+  },
+  {
+   "state": "early",
+   "start": -3649.012,
+   "end": -2739.095,
+   "facet": "ran out in 2024",
+   "head": "One project, 1 certificate",
+   "said": [
+    "11 Dec 2024"
+   ],
+   "got": [
+    "taken out 7.5 years before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "still",
+   "start": -3586.167,
+   "end": 722.441,
+   "facet": "ran out in 2025",
+   "head": "One project, 1 certificate",
+   "said": [
+    "1 Jan 2025"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "24 months after the last moment"
+  },
+  {
+   "state": "still",
+   "start": -3649.07,
+   "end": 719.286,
+   "facet": "ran out in 2025",
+   "head": "One project, 2 certificates",
+   "said": [
+    "4 Jan 2025"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "24 months after the last moment"
+  },
+  {
+   "state": "month",
+   "start": -1806.083,
+   "end": 4.066,
+   "facet": "ran out in 2025",
+   "head": "One project, 1 certificate",
+   "said": [
+    "20 Jan 2025"
+   ],
+   "got": [
+    "replaced 4 days after the last moment"
+   ],
+   "got_end": "the commit says “expir…”"
+  },
+  {
+   "state": "still",
+   "start": -1661.619,
+   "end": 691.666,
+   "facet": "ran out in 2025",
+   "head": "One project, 1 certificate",
+   "said": [
+    "1 Feb 2025"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "23 months after the last moment"
+  },
+  {
+   "state": "still",
+   "start": -997.15,
+   "end": 682.161,
+   "facet": "ran out in 2025",
+   "head": "One project, 3 certificates",
+   "said": [
+    "10 Feb 2025"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "22 months after the last moment"
+  },
+  {
+   "state": "early",
+   "start": -334.042,
+   "end": -299.148,
+   "facet": "ran out in 2025",
+   "head": "One project, 3 certificates",
+   "said": [
+    "25 Feb 2025"
+   ],
+   "got": [
+    "replaced 10 months before the last moment"
+   ],
+   "got_end": "the commit says “expir…”"
+  },
+  {
+   "state": "early",
+   "start": -3642.734,
+   "end": -1716.203,
+   "facet": "ran out in 2025",
+   "head": "One project, 1 certificate",
+   "said": [
+    "28 Feb 2025"
+   ],
+   "got": [
+    "taken out 4.7 years before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "early",
+   "start": -3649.967,
+   "end": -1717.685,
+   "facet": "ran out in 2025",
+   "head": "One project, 2 certificates",
+   "said": [
+    "2 Mar 2025"
+   ],
+   "got": [
+    "taken out 4.7 years before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "early",
+   "start": -3649.969,
+   "end": -1723.44,
+   "facet": "ran out in 2025",
+   "head": "One project, 2 certificates",
+   "said": [
+    "7 Mar 2025"
+   ],
+   "got": [
+    "taken out 4.7 years before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "still",
+   "start": -2037.265,
+   "end": 656.495,
+   "facet": "ran out in 2025",
+   "head": "One project, 1 certificate",
+   "said": [
+    "8 Mar 2025"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "22 months after the last moment"
+  },
+  {
+   "state": "still",
+   "start": -1818.124,
+   "end": 640.099,
+   "facet": "ran out in 2025",
+   "head": "One project, 1 certificate",
+   "said": [
+    "24 Mar 2025"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "21 months after the last moment"
+  },
+  {
+   "state": "later",
+   "start": -1812.374,
+   "end": 411.954,
+   "facet": "ran out in 2025",
+   "head": "One project, 1 certificate",
+   "said": [
+    "26 Mar 2025"
+   ],
+   "got": [
+    "replaced 14 months after the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "still",
+   "start": -364.916,
+   "end": 631.447,
+   "facet": "ran out in 2025",
+   "head": "One project, 4 certificates",
+   "said": [
+    "2 Apr 2025"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "21 months after the last moment"
+  },
+  {
+   "state": "early",
+   "start": -3649.985,
+   "end": -3282.013,
+   "facet": "ran out in 2025",
+   "head": "One project, 1 certificate",
+   "said": [
+    "10 Apr 2025"
+   ],
+   "got": [
+    "replaced 9.0 years before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "month",
+   "start": -364.959,
+   "end": 12.025,
+   "facet": "ran out in 2025",
+   "head": "One project, 2 certificates",
+   "said": [
+    "11 Apr 2025"
+   ],
+   "got": [
+    "replaced 12 days after the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "early",
+   "start": -362.099,
+   "end": -330.14,
+   "facet": "ran out in 2025",
+   "head": "One project, 1 certificate",
+   "said": [
+    "22 Apr 2025"
+   ],
+   "got": [
+    "replaced 11 months before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "month",
+   "start": -624.838,
+   "end": 0.187,
+   "facet": "ran out in 2025",
+   "head": "One project, 1 certificate",
+   "said": [
+    "23 Apr 2025"
+   ],
+   "got": [
+    "replaced 4 hours after the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "still",
+   "start": -820.852,
+   "end": 607.86,
+   "facet": "ran out in 2025",
+   "head": "One project, 1 certificate",
+   "said": [
+    "26 Apr 2025"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "20 months after the last moment"
+  },
+  {
+   "state": "early",
+   "start": -337.17,
+   "end": -314.134,
+   "facet": "ran out in 2025",
+   "head": "One project, 1 certificate",
+   "said": [
+    "29 Apr 2025"
+   ],
+   "got": [
+    "swapped for one that ends no later 10 months before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "still",
+   "start": -819.875,
+   "end": 596.185,
+   "facet": "ran out in 2025",
+   "head": "One project, 1 certificate",
+   "said": [
+    "7 May 2025"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "20 months after the last moment"
+  },
+  {
+   "state": "still",
+   "start": -1818.976,
+   "end": 584.02,
+   "facet": "ran out in 2025",
+   "head": "One project, 1 certificate",
+   "said": [
+    "19 May 2025"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "19 months after the last moment"
+  },
+  {
+   "state": "still",
+   "start": -2879.149,
+   "end": 580.071,
+   "facet": "ran out in 2025",
+   "head": "One project, 1 certificate",
+   "said": [
+    "23 May 2025"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "19 months after the last moment"
+  },
+  {
+   "state": "still",
+   "start": -2880.375,
+   "end": 578.845,
+   "facet": "ran out in 2025",
+   "head": "One project, 1 certificate",
+   "said": [
+    "25 May 2025"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "19 months after the last moment"
+  },
+  {
+   "state": "early",
+   "start": -3649.99,
+   "end": -1944.435,
+   "facet": "ran out in 2025",
+   "head": "One project, 3 certificates",
+   "said": [
+    "10 Jun 2025"
+   ],
+   "got": [
+    "replaced 5.3 years before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "month",
+   "start": -3558.177,
+   "end": 2.992,
+   "facet": "ran out in 2025",
+   "head": "One project, 11 certificates",
+   "said": [
+    "22 Jun 2025"
+   ],
+   "got": [
+    "replaced 3 days after the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "early",
+   "start": -347.117,
+   "end": -339.975,
+   "facet": "ran out in 2025",
+   "head": "One project, 3 certificates",
+   "said": [
+    "24 Jun 2025"
+   ],
+   "got": [
+    "replaced 11 months before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "still",
+   "start": -3636.219,
+   "end": 533.91,
+   "facet": "ran out in 2025",
+   "head": "One project, 8 certificates",
+   "said": [
+    "9 Jul 2025"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "18 months after the last moment"
+  },
+  {
+   "state": "month",
+   "start": -364.986,
+   "end": 2.166,
+   "facet": "ran out in 2025",
+   "head": "One project, 3 certificates",
+   "said": [
+    "19 Jul 2025"
+   ],
+   "got": [
+    "replaced 2 days after the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "still",
+   "start": -525.63,
+   "end": 505.186,
+   "facet": "ran out in 2025",
+   "head": "One project, 1 certificate",
+   "said": [
+    "6 Aug 2025"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "17 months after the last moment"
+  },
+  {
+   "state": "still",
+   "start": -364.013,
+   "end": 490.635,
+   "facet": "ran out in 2025",
+   "head": "One project, 5 certificates",
+   "said": [
+    "21 Aug 2025"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "16 months after the last moment"
+  },
+  {
+   "state": "month",
+   "start": -3649.275,
+   "end": 3.228,
+   "facet": "ran out in 2025",
+   "head": "One project, 2 certificates",
+   "said": [
+    "24 Aug 2025"
+   ],
+   "got": [
+    "replaced 3 days after the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "still",
+   "start": -2211.331,
+   "end": 482.429,
+   "facet": "ran out in 2025",
+   "head": "One project, 3 certificates",
+   "said": [
+    "29 Aug 2025"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "16 months after the last moment"
+  },
+  {
+   "state": "early",
+   "start": -649.987,
+   "end": -622.625,
+   "facet": "ran out in 2025",
+   "head": "One project, 1 certificate",
+   "said": [
+    "16 Sep 2025"
+   ],
+   "got": [
+    "replaced 20 months before the last moment"
+   ],
+   "got_end": "the commit says “expir…”"
+  },
+  {
+   "state": "early",
+   "start": -3649.239,
+   "end": -3642.969,
+   "facet": "ran out in 2025",
+   "head": "One project, 6 certificates",
+   "said": [
+    "10 Oct 2025"
+   ],
+   "got": [
+    "replaced 10.0 years before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "early",
+   "start": -3648.852,
+   "end": -3639.985,
+   "facet": "ran out in 2025",
+   "head": "One project, 9 certificates",
+   "said": [
+    "16 Oct 2025"
+   ],
+   "got": [
+    "replaced 10.0 years before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "still",
+   "start": -3647.923,
+   "end": 426.565,
+   "facet": "ran out in 2025",
+   "head": "One project, 1 certificate",
+   "said": [
+    "24 Oct 2025"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "14 months after the last moment"
+  },
+  {
+   "state": "still",
+   "start": -288.882,
+   "end": 425.661,
+   "facet": "ran out in 2025",
+   "head": "One project, 1 certificate",
+   "said": [
+    "25 Oct 2025"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "14 months after the last moment"
+  },
+  {
+   "state": "still",
+   "start": -1022.774,
+   "end": 420.646,
+   "facet": "ran out in 2025",
+   "head": "One project, 1 certificate",
+   "said": [
+    "30 Oct 2025"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "14 months after the last moment"
+  },
+  {
+   "state": "early",
+   "start": -3625.142,
+   "end": -2054.147,
+   "facet": "ran out in 2025",
+   "head": "One project, 2 certificates",
+   "said": [
+    "7 Nov 2025"
+   ],
+   "got": [
+    "replaced 5.6 years before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "month",
+   "start": -495.358,
+   "end": 29.589,
+   "facet": "ran out in 2025",
+   "head": "One project, 1 certificate",
+   "said": [
+    "15 Nov 2025"
+   ],
+   "got": [
+    "replaced 30 days after the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "still",
+   "start": -343.207,
+   "end": 371.336,
+   "facet": "ran out in 2025",
+   "head": "One project, 1 certificate",
+   "said": [
+    "18 Dec 2025"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "12 months after the last moment"
+  },
+  {
+   "state": "month",
+   "start": -3636.092,
+   "end": 2.797,
+   "facet": "ran out in 2026",
+   "head": "One project, 1 certificate",
+   "said": [
+    "6 Jan 2026"
+   ],
+   "got": [
+    "taken out 3 days after the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "early",
+   "start": -3637.103,
+   "end": -569.22,
+   "facet": "ran out in 2026",
+   "head": "One project, 1 certificate",
+   "said": [
+    "18 Jan 2026"
+   ],
+   "got": [
+    "taken out 19 months before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "early",
+   "start": -1819.281,
+   "end": -648.18,
+   "facet": "ran out in 2026",
+   "head": "One project, 1 certificate",
+   "said": [
+    "19 Jan 2026"
+   ],
+   "got": [
+    "replaced 21 months before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "early",
+   "start": -3597.087,
+   "end": -2847.006,
+   "facet": "ran out in 2026",
+   "head": "One project, 2 certificates",
+   "said": [
+    "23 Jan 2026"
+   ],
+   "got": [
+    "replaced 7.8 years before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "early",
+   "start": -1828.445,
+   "end": -743.038,
+   "facet": "ran out in 2026",
+   "head": "One project, 4 certificates",
+   "said": [
+    "31 Jan 2026"
+   ],
+   "got": [
+    "taken out 2.0 years before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "early",
+   "start": -793.614,
+   "end": -766.252,
+   "facet": "ran out in 2026",
+   "head": "One project, 1 certificate",
+   "said": [
+    "7 Feb 2026"
+   ],
+   "got": [
+    "replaced 2.1 years before the last moment"
+   ],
+   "got_end": "the commit says “expir…”"
+  },
+  {
+   "state": "early",
+   "start": -3647.111,
+   "end": -598.174,
+   "facet": "ran out in 2026",
+   "head": "One project, 1 certificate",
+   "said": [
+    "16 Feb 2026"
+   ],
+   "got": [
+    "taken out 20 months before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "month",
+   "start": -820.048,
+   "end": 0.407,
+   "facet": "ran out in 2026",
+   "head": "One project, 1 certificate",
+   "said": [
+    "13 Mar 2026"
+   ],
+   "got": [
+    "replaced 10 hours after the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "still",
+   "start": -2983.935,
+   "end": 266.225,
+   "facet": "ran out in 2026",
+   "head": "One project, 3 certificates",
+   "said": [
+    "2 Apr 2026"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "9 months after the last moment"
+  },
+  {
+   "state": "month",
+   "start": -364.583,
+   "end": 8.07,
+   "facet": "ran out in 2026",
+   "head": "One project, 4 certificates",
+   "said": [
+    "7 Apr 2026"
+   ],
+   "got": [
+    "replaced 8 days after the last moment"
+   ],
+   "got_end": "the commit says “expir…”"
+  },
+  {
+   "state": "later",
+   "start": -364.962,
+   "end": 175.091,
+   "facet": "ran out in 2026",
+   "head": "One project, 1 certificate",
+   "said": [
+    "8 Apr 2026"
+   ],
+   "got": [
+    "replaced 6 months after the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "early",
+   "start": -3649.951,
+   "end": -3282.939,
+   "facet": "ran out in 2026",
+   "head": "One project, 1 certificate",
+   "said": [
+    "13 Apr 2026"
+   ],
+   "got": [
+    "replaced 9.0 years before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "still",
+   "start": -3648.444,
+   "end": 252.323,
+   "facet": "ran out in 2026",
+   "head": "One project, 3 certificates",
+   "said": [
+    "16 Apr 2026"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "8 months after the last moment"
+  },
+  {
+   "state": "later",
+   "start": -364.265,
+   "end": 46.609,
+   "facet": "ran out in 2026",
+   "head": "One project, 2 certificates",
+   "said": [
+    "22 Apr 2026"
+   ],
+   "got": [
+    "replaced 47 days after the last moment"
+   ],
+   "got_end": "the commit says “expir…”"
+  },
+  {
+   "state": "early",
+   "start": -357.396,
+   "end": -289.057,
+   "facet": "ran out in 2026",
+   "head": "One project, 1 certificate",
+   "said": [
+    "6 May 2026"
+   ],
+   "got": [
+    "replaced 9 months before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "early",
+   "start": -5783.159,
+   "end": -5690.114,
+   "facet": "ran out in 2026",
+   "head": "One project, 2 certificates",
+   "said": [
+    "19 May 2026"
+   ],
+   "got": [
+    "replaced 15.6 years before the last moment"
+   ],
+   "got_end": "the commit says “expir…”"
+  },
+  {
+   "state": "still",
+   "start": -705.505,
+   "end": 213.007,
+   "facet": "ran out in 2026",
+   "head": "One project, 1 certificate",
+   "said": [
+    "25 May 2026"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "7 months after the last moment"
+  },
+  {
+   "state": "still",
+   "start": -364.636,
+   "end": 210.739,
+   "facet": "ran out in 2026",
+   "head": "One project, 1 certificate",
+   "said": [
+    "28 May 2026"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "7 months after the last moment"
+  },
+  {
+   "state": "still",
+   "start": -3564.716,
+   "end": 196.068,
+   "facet": "ran out in 2026",
+   "head": "One project, 1 certificate",
+   "said": [
+    "11 Jun 2026"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "6 months after the last moment"
+  },
+  {
+   "state": "still",
+   "start": -3570.857,
+   "end": 189.927,
+   "facet": "ran out in 2026",
+   "head": "One project, 1 certificate",
+   "said": [
+    "18 Jun 2026"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "6 months after the last moment"
+  },
+  {
+   "state": "still",
+   "start": -268.245,
+   "end": 161.341,
+   "facet": "ran out in 2026",
+   "head": "One project, 1 certificate",
+   "said": [
+    "16 Jul 2026"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "5 months after the last moment"
+  },
+  {
+   "state": "month",
+   "start": -1454.971,
+   "end": 3.962,
+   "facet": "ran out in 2026",
+   "head": "One project, 1 certificate",
+   "said": [
+    "19 Jul 2026"
+   ],
+   "got": [
+    "replaced 4 days after the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "early",
+   "start": -1812.85,
+   "end": -1459.223,
+   "facet": "ran out in 2026",
+   "head": "One project, 1 certificate",
+   "said": [
+    "20 Jul 2026"
+   ],
+   "got": [
+    "replaced 4.0 years before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "still",
+   "start": -1455.962,
+   "end": 157.17,
+   "facet": "ran out in 2026",
+   "head": "One project, 1 certificate",
+   "said": [
+    "20 Jul 2026"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "5 months after the last moment"
+  },
+  {
+   "state": "month",
+   "start": -822.178,
+   "end": 13.538,
+   "facet": "ran out in 2026",
+   "head": "One project, 2 certificates",
+   "said": [
+    "22 Jul 2026"
+   ],
+   "got": [
+    "replaced 14 days after the last moment"
+   ],
+   "got_end": "the commit says “expir…”"
+  },
+  {
+   "state": "month",
+   "start": -3634.499,
+   "end": 0.231,
+   "facet": "ran out in 2026",
+   "head": "One project, 1 certificate",
+   "said": [
+    "23 Jul 2026"
+   ],
+   "got": [
+    "replaced 6 hours after the last moment"
+   ],
+   "got_end": "the commit says “expir…”"
+  },
+  {
+   "state": "early",
+   "start": -3492.054,
+   "end": -3274.101,
+   "facet": "ran out in 2026",
+   "head": "One project, 1 certificate",
+   "said": [
+    "2 Aug 2026"
+   ],
+   "got": [
+    "replaced 9.0 years before the last moment"
+   ],
+   "got_end": "the commit says “expir…”"
+  },
+  {
+   "state": "still",
+   "start": -299.333,
+   "end": 140.843,
+   "facet": "ran out in 2026",
+   "head": "One project, 2 certificates",
+   "said": [
+    "6 Aug 2026"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "5 months after the last moment"
+  },
+  {
+   "state": "still",
+   "start": -359.02,
+   "end": 126.237,
+   "facet": "ran out in 2026",
+   "head": "One project, 1 certificate",
+   "said": [
+    "20 Aug 2026"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "4 months after the last moment"
+  },
+  {
+   "state": "still",
+   "start": -3529.175,
+   "end": 126.177,
+   "facet": "ran out in 2026",
+   "head": "One project, 1 certificate",
+   "said": [
+    "20 Aug 2026"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "4 months after the last moment"
+  },
+  {
+   "state": "month",
+   "start": -294.841,
+   "end": 0.126,
+   "facet": "ran out in 2026",
+   "head": "One project, 1 certificate",
+   "said": [
+    "26 Aug 2026"
+   ],
+   "got": [
+    "replaced 3 hours after the last moment"
+   ],
+   "got_end": "the commit says “expir…”"
+  },
+  {
+   "state": "still",
+   "start": -260.838,
+   "end": 83.245,
+   "facet": "ran out in 2026",
+   "head": "One project, 1 certificate",
+   "said": [
+    "2 Oct 2026"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "3 months after the last moment"
+  },
+  {
+   "state": "month",
+   "start": -930.147,
+   "end": 1.103,
+   "facet": "ran out in 2026",
+   "head": "One project, 2 certificates",
+   "said": [
+    "4 Oct 2026"
+   ],
+   "got": [
+    "replaced 26 hours after the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "early",
+   "start": -3646.492,
+   "end": -3629.743,
+   "facet": "ran out in 2026",
+   "head": "One project, 1 certificate",
+   "said": [
+    "10 Oct 2026"
+   ],
+   "got": [
+    "replaced 9.9 years before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "early",
+   "start": -1825.885,
+   "end": -824.364,
+   "facet": "ran out in 2026",
+   "head": "One project, 1 certificate",
+   "said": [
+    "19 Oct 2026"
+   ],
+   "got": [
+    "replaced 2.3 years before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "early",
+   "start": -3649.147,
+   "end": -198.978,
+   "facet": "ran out in 2026",
+   "head": "One project, 1 certificate",
+   "said": [
+    "29 Oct 2026"
+   ],
+   "got": [
+    "taken out 7 months before the last moment"
+   ],
+   "got_end": "the commit does not say “expir…”"
+  },
+  {
+   "state": "month",
+   "start": -307.982,
+   "end": 15.311,
+   "facet": "ran out in 2026",
+   "head": "One project, 2 certificates",
+   "said": [
+    "3 Nov 2026"
+   ],
+   "got": [
+    "replaced 15 days after the last moment"
+   ],
+   "got_end": "the commit says “expir…”"
+  },
+  {
+   "state": "still",
+   "start": -364.975,
+   "end": 39.153,
+   "facet": "ran out in 2026",
+   "head": "One project, 1 certificate",
+   "said": [
+    "15 Nov 2026"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "39 days after the last moment"
+  },
+  {
+   "state": "early",
+   "start": -1076.585,
+   "end": -1049.223,
+   "facet": "ran out in 2026",
+   "head": "One project, 1 certificate",
+   "said": [
+    "17 Nov 2026"
+   ],
+   "got": [
+    "replaced 2.9 years before the last moment"
+   ],
+   "got_end": "the commit says “expir…”"
+  },
+  {
+   "state": "still",
+   "start": -251.65,
+   "end": 35.34,
+   "facet": "ran out in 2026",
+   "head": "One project, 1 certificate",
+   "said": [
+    "19 Nov 2026"
+   ],
+   "got": [
+    "still there on 25 December 2026"
+   ],
+   "got_end": "35 days after the last moment"
+  },
+  {
+   "state": "month",
+   "start": -822.006,
+   "end": 0.829,
+   "facet": "ran out in 2026",
+   "head": "One project, 2 certificates",
+   "said": [
+    "20 Nov 2026"
+   ],
+   "got": [
+    "replaced 20 hours after the last moment"
+   ],
+   "got_end": "the commit says “expir…”"
+  }
+ ],
+ "from": -183,
+ "to": 365,
+ "cut_label": "the last day",
+ "before_label": "not run out",
+ "after_label": "run out, still in the tests",
+ "after_short": "run out, still there",
+ "pitch": [
+  0.8044692737,
+  1.5
+ ],
+ "inside": [
+  "early",
+  "before",
+  "month"
+ ],
+ "big": {
+  "early": 20,
+  "before": 20,
+  "month": 30
+ },
+ "ticks": [
+  [
+   -183,
+   "−6+"
+  ],
+  [
+   -91,
+   "−3"
+  ],
+  [
+   0,
+   "0"
+  ],
+  [
+   91,
+   "3"
+  ],
+  [
+   183,
+   "6"
+  ],
+  [
+   365,
+   "12+ months"
+  ]
+ ],
+ "facet": "Year",
+ "tally": "last days",
+ "said_label": "Last day of the certificate",
+ "got_label": "What became of it",
+ "strong": "got",
+ "stamp": "",
+ "unit": "Orange says that the certificate had run out. It does not say that a test failed: we ran none, and an old certificate may do no harm.",
+ "social": [
+  "358 last days of test certificates, one thread each"
+ ],
+ "ahead": {
+  "lead": "Ahead: 51 last days",
+  "scope": "Each upright mark is a last day still to come. What happens after it is not known yet.",
+  "days": [
+   14,
+   20,
+   22,
+   33,
+   42,
+   93,
+   106,
+   108,
+   131,
+   132,
+   136,
+   140,
+   143,
+   154,
+   156,
+   223,
+   231,
+   231,
+   240,
+   257,
+   265,
+   271,
+   275,
+   284,
+   300,
+   315,
+   323,
+   324,
+   330,
+   348,
+   357,
+   375,
+   425,
+   428,
+   449,
+   464,
+   481,
+   482,
+   490,
+   505,
+   514,
+   515,
+   588,
+   590,
+   600,
+   621,
+   641,
+   644,
+   644,
+   654,
+   695
+  ],
+  "span": 737,
+  "years": [
+   [
+    7,
+    "2027"
+   ],
+   [
+    372,
+    "2028"
+   ]
+  ],
+  "today": "",
+  "number": "17",
+  "interval": "of 51  (9 to 26)",
+  "words": "will be gone only after the day, within 180 days of it: our forecast",
+  "also": "Gone before it: 4 (0 to 16). Still there 180 days later: 30 (20 to 38). Sealed on 25 December 2026, to be scored from 1 July 2029."
+ }
+}

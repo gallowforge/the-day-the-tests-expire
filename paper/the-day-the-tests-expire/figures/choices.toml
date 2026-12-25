@@ -1,0 +1,13 @@
+kind = "forest"
+data = "derived/choices.json"
+print = "page"
+title = "The step stays under every other way to count, and is not there at false dates"
+holds = "other.lowest.v > 0 and false.moved.lo < 0 and false.pretended.lo < 0"
+subtitle = "More replacements per 100 open cases in the 30 days after the day than in the 30 days before it"
+note = "95% intervals, whole projects drawn. The false dates were fixed in the plan: half a year before the real last day, and, for certificates with two years or more, one year after they came in."
+alt = "The step is {{jump.diff}} ({{jump.diff:ci}}) replacements per 100 cases. Every other way to count keeps it above zero; at the two false dates it is {{false.moved}} and {{false.pretended}}."
+
+[typed]
+"100" = "unit in which shares are told"
+"30" = "length of a window, fixed in the plan"
+"95%" = "level of the intervals, fixed in the plan"

@@ -1,0 +1,14 @@
+{
+ "cases": 257,
+ "same": 257,
+ "second_count": {
+  "after": 171,
+  "before": 11,
+  "month": 75
+ },
+ "first_count": {
+  "after": 171,
+  "before": 11,
+  "month": 75
+ }
+}

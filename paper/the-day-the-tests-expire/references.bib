@@ -1,0 +1,142 @@
+@article{parry2021survey,
+  author = {Parry, Owain and Kapfhammer, Gregory M. and Hilton, Michael and McMinn, Phil},
+  title = {{A Survey of Flaky Tests}},
+  journal = {ACM Transactions on Software Engineering and Methodology},
+  volume = {31},
+  number = {1},
+  year = {2021},
+  doi = {10.1145/3476105},
+  urldate = {2026-12-25},
+  supports = {Its table of causes has the category Time: a test that relies on the local system time and may be flaky through precision and time zone, for example when midnight changes in UTC. The words expire and certificate do not occur in the text.}
+}
+
+@inproceedings{gruber2021python,
+  author = {Gruber, Martin and Lukasczyk, Stephan and Kroi{\ss}, Florian and Fraser, Gordon},
+  title = {{An Empirical Study of Flaky Tests in Python}},
+  booktitle = {IEEE Conference on Software Testing, Verification and Validation},
+  year = {2021},
+  url = {https://arxiv.org/abs/2101.09077},
+  urldate = {2026-12-25},
+  supports = {7,571 flaky tests among 876,186 test cases of 22,352 projects; wrong use of the system time is named as a less common but existing cause, with one example of a job scheduler. Expiry is not mentioned.}
+}
+
+@misc{vila2024future,
+  author = {Vila, Santiago},
+  title = {{MBF: Building packages in the (not so distant) future}},
+  howpublished = {Message to debian-devel},
+  year = {2024},
+  url = {https://www.mail-archive.com/debian-devel@lists.debian.org/msg380551.html},
+  urldate = {2026-12-25},
+  supports = {After a stable release there is a constant flow of packages that fail to build because of time bombs, that is, expired SSL certificates used in tests and similar reasons. With the clock set to 10 June 2028 about 50 packages had time bomb issues of all kinds. Advice: generate test certificates at build time.}
+}
+
+@misc{lohoff2023lintian,
+  author = {Lohoff, Florian},
+  title = {{Bug 1036769: lintian: Check for certificates .pem/.crt/.pkcs12 with expiry set}},
+  howpublished = {Debian bug report},
+  year = {2023},
+  url = {https://www.mail-archive.com/debian-bugs-dist@lists.debian.org/msg1907532.html},
+  urldate = {2026-12-25},
+  supports = {Asks Debian's package checker to look for certificates with an expiry date, because certificates used in build tests made packages fail in a late rebuild.}
+}
+
+@misc{courtes2024traps,
+  author = {Court{\`e}s, Ludovic},
+  title = {{Rebuilding software years later}},
+  howpublished = {Message to rb-general, Reproducible Builds},
+  year = {2024},
+  url = {https://www.mail-archive.com/rb-general@lists.reproducible-builds.org/msg02067.html},
+  urldate = {2026-12-25},
+  supports = {Rebuilding packages from source five years later is tricky, in particular because of time traps: builds or tests that start failing after a certain date.}
+}
+
+@misc{guix56137,
+  author = {Court{\`e}s, Ludovic},
+  title = {{Bug 56137: OpenSSL 1.1.1n test failures due to expired certificates (time bomb)}},
+  howpublished = {GNU Guix bug report},
+  year = {2022},
+  url = {https://issues.guix.gnu.org/56137},
+  urldate = {2026-12-25},
+  supports = {OpenSSL 1.1.1n and 3.0.3 include a time-dependent test that now fails due to an expired certificate; the log shows the alert certificate expired.}
+}
+
+@misc{cpython107562,
+  author = {{CPython contributors}},
+  title = {{Issue 107562: Multiple tests fail due to expired certificates if system date is set further than year 2037ish}},
+  howpublished = {GitHub},
+  year = {2023},
+  url = {https://github.com/python/cpython/issues/107562},
+  urldate = {2026-12-25},
+  supports = {With the clock set to 2040 many tests of Python fail, because the test certificates end in 2037; proposes an end so far away that it will not have to be changed in our lifetimes.}
+}
+
+@misc{mozilla531590,
+  author = {{Mozilla contributors}},
+  title = {{Bug 531590: in-tree certs for ssltunnel+mochitest expire when not regenerated after a year}},
+  howpublished = {Bugzilla},
+  year = {2009},
+  url = {https://bugzilla.mozilla.org/show_bug.cgi?id=531590},
+  urldate = {2026-12-25},
+  supports = {November 2009: all tests of two trees failed after the certificates in the tree expired; the report proposes a test that their validity is at least 6 months in the future, so that one test fails with a clear message well before any other. November 2011: November is here again; do we need to fix this another time? The new certificates then got 10 years. The white board says time-bomb.}
+}
+
+@misc{mozilla1435858,
+  author = {{Mozilla contributors}},
+  title = {{Bug 1435858: add a canary test that will fail before all of the psm xpcshell certificate tests fail}},
+  howpublished = {Bugzilla},
+  year = {2018},
+  url = {https://bugzilla.mozilla.org/show_bug.cgi?id=1435858},
+  urldate = {2026-12-25},
+  supports = {Many test certificates expired before anyone remembered to regenerate them. The canary test, added in February 2019, checks one certificate at a later time than now, so that it fails before the others do.}
+}
+
+@inproceedings{bruhner2022changing,
+  author = {Bruhner, Carl Magnus and Linnarsson, Oscar and Nemec, Matus and Arlitt, Martin and Carlsson, Niklas},
+  title = {{Changing of the Guards: Certificate and Public Key Management on the Internet}},
+  booktitle = {Passive and Active Measurement},
+  year = {2022},
+  url = {https://www.ida.liu.se/~nikca89/papers/pam22.pdf},
+  urldate = {2026-12-25},
+  supports = {Of certificate replacements on the web the share with a gap between the two validity periods fell from 9.34% (up to 2017) to 4.26% (2020). Gaps are over-represented among long-lived certificates.}
+}
+
+@misc{meller2026renewed,
+  author = {Meller, Jonas},
+  title = {{When are TLS certificates renewed, and how often after expiration?}},
+  howpublished = {CertObserver},
+  year = {2026},
+  url = {https://certobserver.com/blog/renewal-analysis},
+  urldate = {2026-12-25},
+  supports = {Of 316,576,332 public certificates that expired in May 2026, 1.2% had a matching renewal in the five days after expiry; the most common renewal time was about a month before; no matching renewal was found for 27.7%; 6.0% late among those valid 360 to 398 days. Not peer reviewed.}
+}
+
+@techreport{hausman2017rdit,
+  author = {Hausman, Catherine and Rapson, David S.},
+  title = {{Regression Discontinuity in Time: Considerations for Empirical Applications}},
+  institution = {National Bureau of Economic Research},
+  number = {23602},
+  year = {2017},
+  doi = {10.3386/w23602},
+  urldate = {2026-12-25},
+  supports = {From the abstract: with time as the running variable many applications lack cross-sectional variation and are estimated far from the threshold; the design is then closer to an event study than to a regression discontinuity design.}
+}
+
+@misc{cpython45392,
+  author = {{CPython contributors}},
+  title = {{Issue 45392: certificate in Lib/test/test\_ssl.py expires in February 2013}},
+  howpublished = {GitHub},
+  year = {2007},
+  url = {https://github.com/python/cpython/issues/45392},
+  urldate = {2026-12-25},
+  supports = {29 August 2007: a note that the certificate in test\_ssl.py will expire in February of 2013 and have to be re-made. Closed on 8 October 2010 with a script that makes the certificates.}
+}
+
+@inproceedings{tiwari2025time,
+  author = {Tiwari, Shrey and Chen, Serena and Joukov, Alexander and Vandervelde, Peter and Li, Ao and Padhye, Rohan},
+  title = {{It's About Time: An Empirical Study of Date and Time Bugs in Open-Source Python Software}},
+  booktitle = {Mining Software Repositories},
+  year = {2025},
+  url = {https://par.nsf.gov/biblio/10651549},
+  urldate = {2026-12-25},
+  supports = {A qualitative study of 151 date and time bugs and their fixes in Python projects; time zones are the largest factor. Certificates are named once in the introduction, as a use of dates.}
+}

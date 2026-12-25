@@ -1,0 +1,171 @@
+{
+ "rows": [
+  {
+   "label": "As planned",
+   "v": 24.89717838,
+   "lo": 17.73734177,
+   "hi": 32.61294638,
+   "n": 257,
+   "s": 2,
+   "main": true
+  },
+  {
+   "group": "At a false date: no jump expected"
+  },
+  {
+   "label": "Last day moved half a year back",
+   "v": 0.385806815,
+   "lo": -0.7998413538,
+   "hi": 1.699480683,
+   "n": 270,
+   "s": 1
+  },
+  {
+   "label": "Long-lived ones, a year after they came in",
+   "v": 1.490157075,
+   "lo": -0.6051544294,
+   "hi": 4.321981424,
+   "n": 499,
+   "s": 1
+  },
+  {
+   "group": "Another way to count"
+  },
+  {
+   "label": "Date the author wrote, not date of commit",
+   "v": 25.05714846,
+   "lo": 17.85383904,
+   "hi": 32.68721715,
+   "n": 257,
+   "s": 1
+  },
+  {
+   "label": "Any way out, not only replaced",
+   "v": 26.95839311,
+   "lo": 19.10969909,
+   "hi": 35.18758651,
+   "n": 257,
+   "s": 1
+  },
+  {
+   "label": "Each project counts once",
+   "v": 25.75970851,
+   "lo": 18.77913639,
+   "hi": 33.22492232,
+   "n": 257,
+   "s": 1
+  },
+  {
+   "label": "First certificate gone, not half",
+   "v": 24.89717838,
+   "lo": 17.73734177,
+   "hi": 32.61294638,
+   "n": 257,
+   "s": 1
+  },
+  {
+   "label": "Copies of other projects kept",
+   "v": 22.24189265,
+   "lo": 15.91150067,
+   "hi": 29.08001808,
+   "n": 303,
+   "s": 1
+  },
+  {
+   "label": "Without the copied release of a library",
+   "v": 26.75314667,
+   "lo": 19.78319783,
+   "hi": 33.94079556,
+   "n": 240,
+   "s": 1
+  },
+  {
+   "label": "180 days or more left on arrival",
+   "v": 25.31032893,
+   "lo": 17.96025716,
+   "hi": 32.82622951,
+   "n": 253,
+   "s": 1
+  },
+  {
+   "label": "Only projects with other work that year",
+   "v": 27.23076923,
+   "lo": 20.29959473,
+   "hi": 34.42122036,
+   "n": 236,
+   "s": 1
+  },
+  {
+   "group": "Another length of time"
+  },
+  {
+   "label": "7 days on each side",
+   "v": 21.95286528,
+   "lo": 15.17241379,
+   "hi": 29.28330583,
+   "n": 257,
+   "s": 1
+  },
+  {
+   "label": "14 days on each side",
+   "v": 24.39352216,
+   "lo": 16.99558611,
+   "hi": 32.26237133,
+   "n": 257,
+   "s": 1
+  },
+  {
+   "label": "60 days on each side",
+   "v": 26.12741362,
+   "lo": 18.64878938,
+   "hi": 33.9561295,
+   "n": 257,
+   "s": 1
+  },
+  {
+   "label": "90 days on each side",
+   "v": 27.76406947,
+   "lo": 19.75594998,
+   "hi": 36.04946668,
+   "n": 257,
+   "s": 1
+  },
+  {
+   "label": "In place 30 days ahead",
+   "v": 25.89393939,
+   "lo": 18.32512315,
+   "hi": 33.59662447,
+   "n": 275,
+   "s": 1
+  },
+  {
+   "label": "In place 180 days ahead",
+   "v": 25.00082988,
+   "lo": 17.85369162,
+   "hi": 32.76703344,
+   "n": 259,
+   "s": 1
+  }
+ ],
+ "value": {
+  "dp": 0,
+  "unit": ""
+ },
+ "n_label": "cases",
+ "x": {
+  "min": -20,
+  "max": 60,
+  "ticks": [
+   -20,
+   0,
+   20,
+   40,
+   60
+  ],
+  "label": "replacements per 100: after minus before",
+  "ref": {
+   "v": 0,
+   "label": "no jump"
+  }
+ }
+}

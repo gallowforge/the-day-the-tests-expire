@@ -1,0 +1,433 @@
+{
+ "made_from_data_up_to": "2026-12-25T00:00:00Z",
+ "score_from": "2029-07-01",
+ "target": {
+  "n": 51,
+  "projects": 38,
+  "known": 314,
+  "known_projects": 94,
+  "before": {
+   "mid": 4,
+   "lo80": 1,
+   "hi80": 8,
+   "lo": 0,
+   "hi": 10,
+   "factor": 2.0,
+   "wide_lo": 0,
+   "wide_hi": 16
+  },
+  "late": {
+   "mid": 17,
+   "lo80": 12,
+   "hi80": 23,
+   "lo": 9,
+   "hi": 26,
+   "factor": 1.0,
+   "wide_lo": 9,
+   "wide_hi": 26
+  },
+  "still": {
+   "mid": 30,
+   "lo80": 23,
+   "hi80": 36,
+   "lo": 20,
+   "hi": 38,
+   "factor": 1.0,
+   "wide_lo": 20,
+   "wide_hi": 38
+  },
+  "shares_known": {
+   "before": 26,
+   "late": 102,
+   "still": 186
+  },
+  "certificates": 105
+ },
+ "tests": [
+  {
+   "start": 2014,
+   "forecast": {
+    "n": 9,
+    "projects": 7,
+    "known": 11,
+    "known_projects": 7,
+    "before": {
+     "mid": 0,
+     "lo80": 0,
+     "hi80": 0,
+     "lo": 0,
+     "hi": 0
+    },
+    "late": {
+     "mid": 1,
+     "lo80": 0,
+     "hi80": 4,
+     "lo": 0,
+     "hi": 6
+    },
+    "still": {
+     "mid": 8,
+     "lo80": 5,
+     "hi80": 9,
+     "lo": 3,
+     "hi": 9
+    }
+   },
+   "happened": {
+    "before": 1,
+    "late": 3,
+    "still": 5
+   }
+  },
+  {
+   "start": 2015,
+   "forecast": {
+    "n": 10,
+    "projects": 8,
+    "known": 12,
+    "known_projects": 8,
+    "before": {
+     "mid": 0,
+     "lo80": 0,
+     "hi80": 0,
+     "lo": 0,
+     "hi": 0
+    },
+    "late": {
+     "mid": 2,
+     "lo80": 0,
+     "hi80": 5,
+     "lo": 0,
+     "hi": 7
+    },
+    "still": {
+     "mid": 8,
+     "lo80": 5,
+     "hi80": 10,
+     "lo": 3,
+     "hi": 10
+    }
+   },
+   "happened": {
+    "before": 0,
+    "late": 4,
+    "still": 6
+   }
+  },
+  {
+   "start": 2016,
+   "forecast": {
+    "n": 8,
+    "projects": 7,
+    "known": 17,
+    "known_projects": 11,
+    "before": {
+     "mid": 0,
+     "lo80": 0,
+     "hi80": 0,
+     "lo": 0,
+     "hi": 0
+    },
+    "late": {
+     "mid": 2,
+     "lo80": 0,
+     "hi80": 5,
+     "lo": 0,
+     "hi": 6
+    },
+    "still": {
+     "mid": 6,
+     "lo80": 3,
+     "hi80": 8,
+     "lo": 2,
+     "hi": 8
+    }
+   },
+   "happened": {
+    "before": 1,
+    "late": 1,
+    "still": 6
+   }
+  },
+  {
+   "start": 2017,
+   "forecast": {
+    "n": 19,
+    "projects": 16,
+    "known": 26,
+    "known_projects": 15,
+    "before": {
+     "mid": 0,
+     "lo80": 0,
+     "hi80": 2,
+     "lo": 0,
+     "hi": 4
+    },
+    "late": {
+     "mid": 5,
+     "lo80": 2,
+     "hi80": 10,
+     "lo": 0,
+     "hi": 12
+    },
+    "still": {
+     "mid": 13,
+     "lo80": 8,
+     "hi80": 17,
+     "lo": 6,
+     "hi": 18
+    }
+   },
+   "happened": {
+    "before": 3,
+    "late": 6,
+    "still": 10
+   }
+  },
+  {
+   "start": 2018,
+   "forecast": {
+    "n": 21,
+    "projects": 19,
+    "known": 36,
+    "known_projects": 19,
+    "before": {
+     "mid": 0,
+     "lo80": 0,
+     "hi80": 2,
+     "lo": 0,
+     "hi": 3
+    },
+    "late": {
+     "mid": 7,
+     "lo80": 3,
+     "hi80": 11,
+     "lo": 2,
+     "hi": 14
+    },
+    "still": {
+     "mid": 13,
+     "lo80": 9,
+     "hi80": 17,
+     "lo": 7,
+     "hi": 19
+    }
+   },
+   "happened": {
+    "before": 2,
+    "late": 6,
+    "still": 13
+   }
+  },
+  {
+   "start": 2019,
+   "forecast": {
+    "n": 22,
+    "projects": 20,
+    "known": 44,
+    "known_projects": 21,
+    "before": {
+     "mid": 1,
+     "lo80": 0,
+     "hi80": 3,
+     "lo": 0,
+     "hi": 5
+    },
+    "late": {
+     "mid": 6,
+     "lo80": 3,
+     "hi80": 10,
+     "lo": 1,
+     "hi": 13
+    },
+    "still": {
+     "mid": 14,
+     "lo80": 10,
+     "hi80": 18,
+     "lo": 8,
+     "hi": 20
+    }
+   },
+   "happened": {
+    "before": 1,
+    "late": 8,
+    "still": 13
+   }
+  },
+  {
+   "start": 2020,
+   "forecast": {
+    "n": 25,
+    "projects": 18,
+    "known": 63,
+    "known_projects": 30,
+    "before": {
+     "mid": 2,
+     "lo80": 0,
+     "hi80": 5,
+     "lo": 0,
+     "hi": 7
+    },
+    "late": {
+     "mid": 7,
+     "lo80": 3,
+     "hi80": 12,
+     "lo": 2,
+     "hi": 14
+    },
+    "still": {
+     "mid": 16,
+     "lo80": 11,
+     "hi80": 20,
+     "lo": 8,
+     "hi": 22
+    }
+   },
+   "happened": {
+    "before": 2,
+    "late": 12,
+    "still": 11
+   }
+  },
+  {
+   "start": 2021,
+   "forecast": {
+    "n": 41,
+    "projects": 26,
+    "known": 84,
+    "known_projects": 39,
+    "before": {
+     "mid": 3,
+     "lo80": 1,
+     "hi80": 7,
+     "lo": 0,
+     "hi": 10
+    },
+    "late": {
+     "mid": 12,
+     "lo80": 6,
+     "hi80": 17,
+     "lo": 4,
+     "hi": 21
+    },
+    "still": {
+     "mid": 26,
+     "lo80": 19,
+     "hi80": 32,
+     "lo": 16,
+     "hi": 35
+    }
+   },
+   "happened": {
+    "before": 2,
+    "late": 14,
+    "still": 25
+   }
+  },
+  {
+   "start": 2022,
+   "forecast": {
+    "n": 40,
+    "projects": 27,
+    "known": 106,
+    "known_projects": 49,
+    "before": {
+     "mid": 3,
+     "lo80": 0,
+     "hi80": 6,
+     "lo": 0,
+     "hi": 9
+    },
+    "late": {
+     "mid": 12,
+     "lo80": 7,
+     "hi80": 18,
+     "lo": 4,
+     "hi": 21
+    },
+    "still": {
+     "mid": 25,
+     "lo80": 19,
+     "hi80": 30,
+     "lo": 15,
+     "hi": 33
+    }
+   },
+   "happened": {
+    "before": 4,
+    "late": 13,
+    "still": 23
+   }
+  },
+  {
+   "start": 2023,
+   "forecast": {
+    "n": 45,
+    "projects": 31,
+    "known": 131,
+    "known_projects": 57,
+    "before": {
+     "mid": 3,
+     "lo80": 1,
+     "hi80": 7,
+     "lo": 0,
+     "hi": 10
+    },
+    "late": {
+     "mid": 15,
+     "lo80": 9,
+     "hi80": 22,
+     "lo": 6,
+     "hi": 26
+    },
+    "still": {
+     "mid": 27,
+     "lo80": 20,
+     "hi80": 33,
+     "lo": 16,
+     "hi": 36
+    }
+   },
+   "happened": {
+    "before": 6,
+    "late": 11,
+    "still": 28
+   }
+  },
+  {
+   "start": 2024,
+   "forecast": {
+    "n": 57,
+    "projects": 39,
+    "known": 172,
+    "known_projects": 65,
+    "before": {
+     "mid": 4,
+     "lo80": 1,
+     "hi80": 8,
+     "lo": 0,
+     "hi": 10
+    },
+    "late": {
+     "mid": 18,
+     "lo80": 12,
+     "hi80": 26,
+     "lo": 9,
+     "hi": 30
+    },
+    "still": {
+     "mid": 34,
+     "lo80": 27,
+     "hi80": 41,
+     "lo": 23,
+     "hi": 45
+    }
+   },
+   "happened": {
+    "before": 4,
+    "late": 19,
+    "still": 34
+   }
+  }
+ ]
+}

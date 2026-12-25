@@ -1,0 +1,103 @@
+#!/bin/sh
+# last-days: the last day of every certificate in the files that git tracks here, the earliest first.
+#
+#   sh last-days                        lists them: last day, days left, file
+#   sh last-days --fail 180             the same, and ends with 1 if one has fewer than 180 days left
+#   sh last-days --skip 'tests/old*'    leaves files out, such as certificates that are meant to have run out; may be given again
+#
+# It looks at *.pem, *.crt, *.cer and *.cert, in capitals or not, from the current folder down, and reads every certificate of a
+# bundle, in PEM or DER. Files without a certificate (keys, requests) are counted and never make it fail. Key text is not passed on.
+# A broken certificate is named on the error output and does not make it fail either. Submodules are not entered.
+# Ends with 0: fine; 1: a last day is near or past (only with --fail); 2: it could not look.
+# Needs sh, git, openssl (OpenSSL or LibreSSL) and awk. Changes nothing, reads no network.
+LC_ALL=C; export LC_ALL
+fail=''
+die() { echo "last-days: $*" >&2; exit 2; }
+n=$#
+while [ "$n" -gt 0 ]; do
+    a=$1; shift; n=$((n - 1))
+    case $a in
+    -h | --help) awk 'NR > 1 { if (!/^#/) exit; sub(/^# ?/, ""); print }' "$0"; exit 0 ;;
+    --fail | --skip) [ "$n" -gt 0 ] || die "$a needs a value" ;;
+    *) die "I do not know '$a'; see --help" ;;
+    esac
+    v=$1; shift; n=$((n - 1))
+    case $a in
+    --fail) case $v in '' | *[!0-9]*) die "--fail needs a number of days" ;; esac; fail=$v ;;
+    --skip) set -- "$@" ":(exclude)$v" ;;
+    esac
+done
+for t in git openssl awk; do command -v "$t" >/dev/null 2>&1 || die "$t is not installed"; done
+git rev-parse --is-inside-work-tree >/dev/null 2>&1 || die "this is no git work tree"
+tab=$(printf '\t')
+
+# git writes a name with special characters in quotes, all in plain letters ("gr\303\266sse"). awk turns each line into two formats from which printf
+# makes the exact name and the name to show; what could upset a terminal stays in quotes. So no awk has to deal with foreign letters.
+git -c core.quotePath=true ls-files -- ':(icase)*.pem' ':(icase)*.crt' ':(icase)*.cer' ':(icase)*.cert' "$@" |
+awk '{
+    exact = show = $0; gsub(/%/, "%%", show)
+    if ($0 ~ /^"/) {
+        exact = substr($0, 2, length($0) - 2); gsub(/\\"/, "\\042", exact)
+        rest = exact; gsub(/\\[23][0-7][0-7]/, "", rest)
+        if (rest ~ /\\/) gsub(/\\/, "\\\\", show); else show = 0
+    }
+    gsub(/%/, "%%", exact); print exact; print (show == 0 ? exact : show)
+}' |
+while IFS= read -r exact && IFS= read -r show; do
+    file=$(printf "./$exact"; printf x); file=${file%x}
+    [ -f "$file" ] && [ -r "$file" ] || continue
+    dates=$(awk '
+        { sub(/\r$/, "") }
+        /-----BEGIN (X509 |TRUSTED )?CERTIFICATE-----/ { on = 1; text = ""; sub(/^.*-----BEGIN/, "-----BEGIN") }
+        on { sub(/^[ \t]+/, ""); text = text $0 "\n" }
+        on && /-----END (X509 |TRUSTED )?CERTIFICATE-----/ {
+            on = 0
+            ask = "openssl x509 -noout -enddate 2>/dev/null || echo unread"
+            printf "%s", text | ask; close(ask)
+        }
+        END { if (on) print "unread" }' <"$file")
+    if [ -z "$dates" ]; then    # no text form: a file in DER, or no certificate
+        dates=$(openssl x509 -inform DER -noout -enddate <"$file" 2>/dev/null) || dates=none
+    fi
+    printf '%s\n' "$dates" | while IFS= read -r d; do
+        case $d in
+        notAfter=*[0-9]:[0-9]*) printf 'date\t%s\t%s\n' "${d#notAfter=}" "$show" ;;
+        none) printf 'none\t\t%s\n' "$show" ;;
+        *) printf 'unread\t\t%s\n' "$show" ;;
+        esac
+    done
+done |
+awk -F"$tab" -v now="$(date -u '+%Y %m %d %H %M %S')" '
+    function day(y, m, d) { if (m < 3) { y--; m += 12 } return 365 * y + int(y / 4) - int(y / 100) + int(y / 400) + int((153 * m - 457) / 5) + d }
+    BEGIN { split(now, t, " "); today = day(t[1], t[2] + 0, t[3]); clock = t[4] * 3600 + t[5] * 60 + t[6] }
+    { name = substr($0, length($1) + length($2) + 3) }
+    $1 == "date" {
+        split($2, p, " +"); split(p[3], h, ":"); m = (index("JanFebMarAprMayJunJulAugSepOctNovDec", p[1]) + 2) / 3
+        left = day(p[4], m, p[2]) - today; if (h[1] * 3600 + h[2] * 60 + h[3] < clock) left--
+        printf "%04d-%02d-%02d\t%d\t%s\n", p[4], m, p[2], left, name; next
+    }
+    { printf "%s\t\t%s\n", $1, name }' |
+sort |
+awk -F"$tab" -v fail="$fail" '
+    { name = substr($0, length($1) + length($2) + 3) }
+    $1 == "none" { none++; next }
+    $1 == "unread" { bad++; print "elast-days: a certificate in this file could not be read: " name; next }
+    { all++; if (fail != "" && $2 + 0 < fail + 0) near++; printf "o%s %7d days  %s\n", $1, $2, name }
+    END {
+        printf "elast-days: %d certificates; %d files without one", all, none
+        if (fail != "") printf "; %d with fewer than %d days left", near, fail
+        if (near) end = 1; else if (bad && !all) end = 2; else end = 0      # if nothing at all could be read, the fault may be openssl
+        printf "\nx%d\n", end
+    }' |
+{
+    end=2       # stays so if a part before this one broke off
+    while IFS= read -r line; do
+        text=${line#?}
+        case $line in
+        o*) printf "$text\n" ;;
+        e*) printf "$text\n" >&2 ;;
+        x*) end=$text ;;
+        esac
+    done
+    exit "$end"
+}

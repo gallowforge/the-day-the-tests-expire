@@ -1,0 +1,29 @@
+title = "The day the tests expire"
+short = "The day the tests expire"
+author = "Ali Husain"
+home = "https://gallowforge.dev/"
+role = "Software engineer and product designer"
+foot = "Ali Husain · Gallowforge"
+date = 2026-12-25
+status = "Preprint, not peer reviewed"
+series = "Measurement papers"
+lede = "Of the test certificates still in place 90 days before their last day, hardly any were dealt with in time ({{anybefore:kn}} cases). Many others had been cleared long before ({{early:kn}} last days)."
+lede_holds = "anybefore.hi < 0.1 and early.v > 5 * anybefore.k"
+keywords = ["X.509 certificates", "test fixtures", "expiry", "time bombs", "software repositories", "forecast"]
+causal_design = false
+labels_by_model = false
+max_pages = 6
+
+[opening]
+figure = "lastday"
+
+[print]
+figure_on_page_one = true
+
+[abstract]
+min_words = 120
+max_words = 250
+
+[analysis]
+script = "analysis.py"
+inputs = ["data/certs.csv", "data/certs-corrected.csv", "data/projects.csv", "data/audit.json", "data/frame.json", "data/reader-check.json", "data/recount.json", "data/forecast.json", "data/measure.py", "data/judge.py"]

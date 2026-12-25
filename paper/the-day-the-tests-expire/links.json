@@ -1,0 +1,72 @@
+{
+ "https://github.com/python/cpython/issues/45392": {
+  "state": "ok",
+  "checked": "2026-12-25",
+  "why": "HTTP 200"
+ },
+ "https://bugzilla.mozilla.org/show_bug.cgi?id=531590": {
+  "state": "ok",
+  "checked": "2026-12-25",
+  "why": "HTTP 200"
+ },
+ "https://bugzilla.mozilla.org/show_bug.cgi?id=1435858": {
+  "state": "ok",
+  "checked": "2026-12-25",
+  "why": "HTTP 200"
+ },
+ "https://www.mail-archive.com/debian-bugs-dist@lists.debian.org/msg1907532.html": {
+  "state": "ok",
+  "checked": "2026-12-25",
+  "why": "HTTP 200"
+ },
+ "https://github.com/python/cpython/issues/107562": {
+  "state": "ok",
+  "checked": "2026-12-25",
+  "why": "HTTP 200"
+ },
+ "https://www.mail-archive.com/rb-general@lists.reproducible-builds.org/msg02067.html": {
+  "state": "ok",
+  "checked": "2026-12-25",
+  "why": "HTTP 200"
+ },
+ "https://issues.guix.gnu.org/56137": {
+  "state": "ok",
+  "checked": "2026-12-25",
+  "why": "HTTP 200"
+ },
+ "https://www.mail-archive.com/debian-devel@lists.debian.org/msg380551.html": {
+  "state": "ok",
+  "checked": "2026-12-25",
+  "why": "HTTP 200"
+ },
+ "https://doi.org/10.1145/3476105": {
+  "state": "ok",
+  "checked": "2026-12-25",
+  "why": "the DOI resolves"
+ },
+ "https://arxiv.org/abs/2101.09077": {
+  "state": "ok",
+  "checked": "2026-12-25",
+  "why": "HTTP 200"
+ },
+ "https://par.nsf.gov/biblio/10651549": {
+  "state": "ok",
+  "checked": "2026-12-25",
+  "why": "HTTP 200"
+ },
+ "https://www.ida.liu.se/~nikca89/papers/pam22.pdf": {
+  "state": "ok",
+  "checked": "2026-12-25",
+  "why": "HTTP 200"
+ },
+ "https://certobserver.com/blog/renewal-analysis": {
+  "state": "ok",
+  "checked": "2026-12-25",
+  "why": "HTTP 200"
+ },
+ "https://doi.org/10.3386/w23602": {
+  "state": "ok",
+  "checked": "2026-12-25",
+  "why": "the DOI resolves"
+ }
+}

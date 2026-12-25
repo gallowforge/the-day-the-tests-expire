@@ -1,0 +1,16 @@
+kind = "lastday"
+data = "derived/lastday.json"
+print = "page"
+title = "Test certificates go long before the last day or only after it, hardly ever just before"
+holds = "jump.diff.lo > 0 and anybefore.hi < 0.1 and early.v > 5 * anybefore.k"
+subtitle = "Last days of test certificates in open-source projects, one thread each"
+note = "Drawn from −6 to 12 months; what ended outside stands at the edge. Not drawn: {{came}} last days whose certificates came less than 90 days before."
+alt = "Each thread is one last day of a project's test certificates. {{early:k}} of {{drawn}} threads end more than 90 days before the day, {{anybefore:k}} in the 90 days before it, {{anymonth:k}} in the 30 days after it, {{anylater:k}} later, and {{still:k}} go on to today. To the right, {{coming}} last days of 2027 and 2028 wait."
+
+[typed]
+"30" = "length of a window, fixed in the plan"
+"90" = "length of a window, fixed in the plan"
+"2027" = "a year of the calendar"
+"2028" = "a year of the calendar"
+"−6" = "end of the axis"
+"12" = "end of the axis"
