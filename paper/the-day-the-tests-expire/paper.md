@@ -16,7 +16,7 @@ In August [2007]{.typed reason="a year of the calendar"} somebody told the Pytho
 
 We tested only the script; the prices are our judgement.
 
-1. *Look now.* `last-days`, a small script beside this paper, lists every last day in a repository with git, openssl and awk. Price: one command.
+1. *Look now.* `last-days`, a small script beside this paper, lists the last day of every certificate in the `.pem`, `.crt`, `.cer` and `.cert` files that git tracks, with git, openssl and awk. Price: one command.
 2. *Let a check fail early.* With `--fail 180` the script ends with an error when a certificate has fewer than [180 days]{.typed reason="parameter fixed in the plan"} left. Run it with the tests, and leave out with `--skip` what is meant to have run out. Mozilla has had such a "canary" since [2019]{.typed reason="a year of the calendar"}; it looks [three weeks]{.typed reason="number from the cited source"} ahead, at one certificate [@mozilla1435858]. In [2023]{.typed reason="a year of the calendar"} Debian's package checker was asked to flag certificates that can expire [@lohoff2023lintian]. Price: red builds while nothing is broken.
 3. *Make the certificates when the tests run.* No date is left in the repository. Price: a tool in the tests and a little time.
 4. *Give them a long life,* as Python was asked to do [@cpython107562]. Price: the date remains, and some programs refuse one that lasts many years.
@@ -41,7 +41,7 @@ On the web, renewal is measured. Of the certificates replaced there, [4.26%]{.ty
 
 # How we measured {#method}
 
-**Projects.** The [200]{.typed reason="parameter fixed in the plan"} most starred repositories of each of [20]{.typed reason="parameter fixed in the plan"} languages on GitHub, {{frame}} in all, without forks, archived ones and the {{pilot.inside}} used for a trial. {{holding}} hold a `.pem`, `.crt`, `.cer` or `.cert` file under a path with a word for tests today, outside folders of other people's code. We read the history of {{studied}}; the {{toolarge}} with more than [100,000]{.typed reason="limit of size, see the changes from the plan"} files were left out.
+**Projects.** The [200]{.typed reason="parameter fixed in the plan"} most starred repositories of each of [20]{.typed reason="parameter fixed in the plan"} languages on GitHub, without forks and archived ones: {{frame}} in all. The {{pilot.inside}} of them used for a trial were left out. {{holding}} hold a `.pem`, `.crt`, `.cer` or `.cert` file under a path with a word for tests today, outside folders of other people's code. We read the history of {{studied}}; the {{toolarge}} with more than [100,000]{.typed reason="limit of size, see the changes from the plan"} files were left out.
 
 **Certificates.** A certificate is known by its bytes. It is in place while any such file on the main branch holds it, so moving a file changes nothing. Of {{certs.all}} certificates {{certs}} are counted. Left out are {{out.path}} outside test paths, {{out.vendor}} in such folders, {{out.bundle}} in files with more than [ten]{.typed reason="parameter fixed in the plan"}, {{out.public}} from public authorities, {{out.pilot}} known from the trial and {{out.copy}} copies of an earlier project's. Another {{out.dead}} came in after their last day, as some tests need, and {{out.short}} had less than [30 days]{.typed reason="parameter fixed in the plan"} left.
 
@@ -49,7 +49,7 @@ On the web, renewal is measured. Of the certificates replaced there, [4.26%]{.ty
 
 **The step** is the number of replacements per [100]{.typed reason="unit in which shares are told"} open cases in the [30 days]{.typed reason="parameter fixed in the plan"} after the last moment, minus that of the [30 days]{.typed reason="parameter fixed in the plan"} before. The day was fixed when the certificate was made, so no release has a reason to fall on it. This is close to a jump at a cut-off in time [@hausman2017rdit], but each case has its own date. Intervals are [95%]{.typed reason="parameter fixed in the plan"} and come from drawing whole projects.
 
-**The tool was tested first.** On made-up histories, with a step and without, it gave the planted answer. For {{reader.same:kn}} certificates of these projects it reads the same last moment as `openssl`. A second program, by the same language model, opens each project as it stood at the last moment and [30 days]{.typed reason="parameter fixed in the plan"} later. It puts {{recount.same:kn}} cases in the same of three groups (gone before, in the month after, not by then), and does not test "replaced".
+**The tool was tested first.** On made-up histories, with a step and without, it gave the planted answer. For all {{reader.same:k}} certificates of these projects that both could read, it reads the same last moment as `openssl`; {{reader.ours}} more were read only by the tool and {{reader.openssl}} only by `openssl`. A second program, by the same language model, opens each project as it stood at the last moment and [30 days]{.typed reason="parameter fixed in the plan"} later. It puts {{recount.same:kn}} cases in the same of three groups (gone before, in the month after, not by then), and does not test "replaced".
 
 # Results {#results .results}
 
