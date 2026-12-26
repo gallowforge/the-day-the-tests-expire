@@ -6,6 +6,8 @@ Test suites carry certificates, and each has its last day written inside. Do pro
 
 **Read the paper:** [5 pages](public/the-day-the-tests-expire.pdf). Preprint, not peer reviewed.
 
+**Move through it:** [every certificate we found, drawn as a thread](https://gallowforge.dev/last-day/) that goes slack on its last day. The same data [as a film](https://gallowforge.dev/last-day/the-last-day.mp4), 55 seconds.
+
 ![Test certificates go long before the last day or only after it, hardly ever just before](public/social.png)
 
 ## The answer
